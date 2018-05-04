@@ -34,6 +34,12 @@ Most of these functionalities can be extended through plugins (**See how to crea
 
 For a more advanced view of the architecture of INGInious, see [Understand INGInious](Understand-INGInious.md).
 
+Follow image shows the architecture of the application:
+
+![UNCode Architecture](assets/images/UNCode_Architecture.png)
+
+
+
 ### Docker containers
 
 Docker containers are small virtual operating systems that provides isolation between the processes and resources of the host operating system. Docker allows to create and ship any software on any free Linux distribution.
