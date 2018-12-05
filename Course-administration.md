@@ -73,9 +73,9 @@ Course structures (classrooms) can be exported for backup or manual edition via 
 
 This page you will see all the course's tasks, additionally you can do/see the following:
 
-- You can create a new task, where you have to add the *task id*, this id can only has alphanumeric characters plus '-' or '_'. Once you click on *Create new task* button, it takes you to another page to add your settings. Please go to [How to create a task?](How-to-create-a-task.md)
+- You can create a new task, where you have to add the *task id*, this id can only has alphanumeric characters plus '-' or '_'. Once you click on *Create new task* button, it takes you to another page to add your settings. Please go to [How to create a task?](How-to-create-a-task)
 - See the number of students who viewed them at least one time, the number of tries, as well as the number of students who succeeded the task.
-- For every task, you can edit it ([How to create a task?](How-to-create-a-task.md)).
+- For every task, you can edit it ([How to create a task?](How-to-create-a-task)).
 - Additionally, you are able to view the results of every task, this shows the results for this task of each student, its grade, number of submissions and the actual submissions of each students on this task. Also, you can download a *csv file* where you will get more easily the grade for each student.
 - When you click on **Change task order** button, this is to change the order which the tasks are shown to the user. This is important to, for example, show the last created tasks in the top. 
 
