@@ -19,7 +19,7 @@ This is intended to show you the steps you should/must follow to create a task w
 
    4. In the case the problem type is *Code file multiple languages*, you should set the available extension files and the maxim file size.
 
-2.  Now go to **Basic settings** tab, here you have the following options:
+2. Now go to **Basic settings** tab, here you have the following options:
 
    - Timeout limit: this is the CPU timeout in seconds, so this is pretty much the time the code is going to last executing. 
    - The task name, we suggest to add a very descriptive name a this is what all users are going to see.
