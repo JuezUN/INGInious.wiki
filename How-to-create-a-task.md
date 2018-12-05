@@ -21,7 +21,6 @@ This is intended to show you the steps you should/must follow to create a task w
 
 2. Now go to **Basic settings** tab, here you have the following options:
 
-   - Timeout limit: this is the CPU timeout in seconds, so this is pretty much the time the code is going to last executing. 
    - The task name, we suggest to add a very descriptive name a this is what all users are going to see.
 
    - The context: this text area is intended to write the task description using the RST language. In order to help writing this context, you'll get a template to see how to write it which you should follow and make some modifications with the corresponding task description. Also you have a button in the top where you get more information to write this description using RST language.
@@ -45,7 +44,7 @@ This is intended to show you the steps you should/must follow to create a task w
 
    Also, would be a good idea to upload the solution code for the task.
 
-6.  The **Grader** tab is to configure how the task is going to be assessed (e.g. Add test cases):
+6. The **Grader** tab is to configure how the task is going to be assessed (e.g. Add test cases):
 
    - The first option you see is 'Automatically generate grader', **make sure it is checked** as this will generate all necessary files to run the code.
    - Problem ID: here you have to select the problem ID that you previously created in the **subproblems tab**.
