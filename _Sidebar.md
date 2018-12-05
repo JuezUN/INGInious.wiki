@@ -5,8 +5,7 @@
 * **User's Documentation:**
    - [Course administration](Course-administration)
      - Tasks:
-       - How to create a task
-       - How to configure the grader
+       - [How to create a task?](how-to-create-a-task)
        - [How to assess a project](How-to-assess-a-project)
          - [How to create a Makefile](How-to-create-a-Makefile)
 * **Developer's Documentation:**
