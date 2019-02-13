@@ -15,7 +15,6 @@
      * About codemirror linter
    * [How to create plugins](How-to-create-plugins)
    * [How to add a new subproblem for a task](How-to-add-a-new-subproblem-for-a-task)
-   * Understand automatic grader
-   * How to test
+   * [How to connect to VPN](How-to-connect-to-VPN)
    * [How to create statistics](How-to-create-statistics)
    * [How to create a new container](How-to-create-a-new-container)
