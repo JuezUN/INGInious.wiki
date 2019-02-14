@@ -16,5 +16,6 @@
    * [How to create plugins](How-to-create-plugins)
    * [How to add a new subproblem for a task](How-to-add-a-new-subproblem-for-a-task)
    * [How to connect to VPN](How-to-connect-to-VPN)
+   * [How to set up HTTPS](How-to-set-up-HTTPS)
    * [How to create statistics](How-to-create-statistics)
    * [How to create a new container](How-to-create-a-new-container)
