@@ -44,3 +44,8 @@ The idea is to renew the certificate automatically, as it was said before, the c
 ```
 
 Add this line on *crontab* to automatically renew the certificates. After this, you are done!
+
+**Notes:**
+
+- You can check everything works and security you got here: https://www.ssllabs.com/ssltest/index.html
+- If HTTPS is not working, check that the port (443) is open.
