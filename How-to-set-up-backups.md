@@ -21,7 +21,7 @@ We consider that tasks are not changing very often, therefore a constant backup 
 2. As it was described before, this example creates an automatic backup every Sunday at 00:00:00. Add the next cron.
 
    ```bash
-   0 0 * * 0 root uncode_tasks_backup create && uncode_tasks_backup push
+   0 0 * * 0 /usr/bin/uncode_tasks_backup create && /usr/bin/uncode_tasks_backup push
    ```
 
 3. Save the file and the cron will be installed.
@@ -35,15 +35,15 @@ As backing up the database is crucial we consider having a backup 2 days, 7 days
 2. Add the next crons:
 
    ```
-   0 2 */2 * * root cd /your/backup/local/repo/ && uncode_database_backup create && uncode_database_backup push
+   0 2 */2 * * cd /your/backup/local/repo/ && /usr/bin/uncode_database_backup create && /usr/bin/uncode_database_backup push
    ```
 
    ```
-   0 2 * * 0 root cd /your/backup/local/repo/ && uncode_database_backup create && uncode_database_backup push
+   0 2 * * 0 cd /your/backup/local/repo/ && /usr/bin/uncode_database_backup create && /usr/bin/uncode_database_backup push
    ```
 
    ```
-   0 2 1 * * root cd /your/backup/local/repo/ && uncode_database_backup create && uncode_database_backup push
+   0 2 1 * * cd /your/backup/local/repo/ && /usr/bin/uncode_database_backup create && /usr/bin/uncode_database_backup push
    ```
 
    For this case, you should edit them with the location of your local repository in order to create the backup and push it to the remote repository.
