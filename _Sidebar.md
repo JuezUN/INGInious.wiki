@@ -1,4 +1,4 @@
-* [Home](Home.md)
+* [Home](Home)
 * **Installation, Deployment and update:**
   * [How to deploy](How-to-deploy)
   * [Common problems](Common-problems)
