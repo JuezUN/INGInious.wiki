@@ -40,7 +40,7 @@ certbot renew
 The idea is to renew the certificate automatically, as it was said before, the certificates last for 90 days but they are available to renewal 30 days before it ends. So we are going to do a cron job that runs at noon and midnight every day trying to renew the certificate. That means that 30 days before the certificate will renew.
 
 ```
-0 0,12 * * * python -c 'import random; import time; time.sleep(random.random() * 3600)' && certbot renew 
+0 */12 * * * python -c 'import random; import time; time.sleep(random.random() * 3600) && certbot -q renew --renew-hook "systemctl reload nginx"
 ```
 
 Add this line on *crontab* to automatically renew the certificates. After this, you are done!
