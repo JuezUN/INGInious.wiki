@@ -1,6 +1,6 @@
 * [Home](Home)
 * **Installation, Deployment and update:**
-  * [How to deploy](How-to-deploy)
+  * [Setup development environment](Setup-development-environment)
   * [Common problems](Common-problems)
 * **User's Documentation:**
    - [Course administration](Course-administration)
