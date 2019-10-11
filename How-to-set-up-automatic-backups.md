@@ -1,4 +1,45 @@
 # How to set up automatic backups
+In UNCode we have to separate places where backups are done, a GitLab repository containing the task and course files and the Database backs up in Google Drive, here you will know how to set up the different automatic backups. However, both of them use cron jobs to does every certain time:
+
+### Automatic backup for database
+
+To backup the Mongo DB, you need to have a Google account to store your data in Google Drive. Once you can are ready, follow the next steps:
+
+1. In the [Deployment](https://github.com/JuezUN/Deployment) repository you will find a file called *install_gdrive_db_backup.sh*, this file does the necessary steps to install this script:
+
+   ```bash
+   ./install_gdrive_db_backup.sh
+   ```
+
+2. Once *gdrive* is installed, you need to set up the Google credentials and allow gdrive to access your Google account to be able to upload or delete files. For that, run the command:
+
+   ```bash
+   sudo gdrive list
+   ```
+
+   This command, will give a link that you have to follow and give permissions to GDrive. Once this is done, it returns a token which you have to paste in the console.
+
+   After this. you are ready to set up the cron jobs.
+
+
+3. **Cron to automatize backup**
+
+   This cron will be run every Monday at 4 am, so not many users are using UNCode. However, feel free to create your own crons.  
+
+   1. Check [documentation about uncode_database_backups](https://github.com/JuezUN/Deployment/tree/master/uncode_scripts) to see how to use the script.
+
+   2. Add the next cron running:
+
+      ```bash
+      sudo crontab -e
+      ```
+
+      ```
+      0 4 * * 1 cd /your/backup/local/repo/ && /usr/bin/uncode_database_backup create && /usr/bin/uncode_database_backup upload
+      ```
+
+### Automatic backup for task and course files
+
 In order to set up the automatic backup and set some crons, we should set up the ssh keys and put them in the remote repository.
 
 1. Configure the ssh on the remote. Follow the instructions on this page: https://docs.gitlab.com/ee/ssh/ (If your remote repository is not on GitLab, these instructions work for almost all of them, as the process to generate the ssh key is the same).
@@ -12,7 +53,7 @@ Now in order to do automatic backups, you must set cron jobs for each backup (ta
 
 First check the [documentation](https://github.com/JuezUN/Deployment/tree/master/uncode_scripts) of uncode scripts to make the backups.
 
-### Cron for tasks backup
+**Cron for tasks backup**
 
 We consider that tasks are not changing very often, therefore a constant backup is not necessary. We consider a weekly backup is fair enough (every Sunday at 00:00:00). However, you are free to create your own backup policy.
 
@@ -26,32 +67,3 @@ We consider that tasks are not changing very often, therefore a constant backup 
 
 3. Save the file and the cron will be installed.
 
-### Cron for database backup
-
-As backing up the database is crucial we consider having a backup 2 days, 7 days and every month. This works for us, but you can create your own backup policy for the database.
-
-1.  Check [documentation about uncode_database_backups](https://github.com/JuezUN/Deployment/tree/master/uncode_scripts) to see how to use the script. Check the origin url is configured with the ssh one. If it is not the case, update that information.
-
-2. Add the next crons:
-
-   ```
-   0 2 */2 * * cd /your/backup/local/repo/ && /usr/bin/uncode_database_backup create && /usr/bin/uncode_database_backup push
-   ```
-
-   ```
-   0 2 * * 0 cd /your/backup/local/repo/ && /usr/bin/uncode_database_backup create && /usr/bin/uncode_database_backup push
-   ```
-
-   ```
-   0 2 1 * * cd /your/backup/local/repo/ && /usr/bin/uncode_database_backup create && /usr/bin/uncode_database_backup push
-   ```
-
-   For this case, you should edit them with the location of your local repository in order to create the backup and push it to the remote repository.
-
-   The first cron, runs every 2 days at 2 am.
-
-   Second crons, runs every Sunday at 2 am.
-
-   Third one, runs the day 1 of every month at 2 am.
-
-   ​
