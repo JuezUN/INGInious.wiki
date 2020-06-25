@@ -29,11 +29,9 @@ This process involve two main steps:
 
 * #### Create API:
 
-  The statistics APIs are implemented as INGInious pages in the **pages.py**  file (inside the *plugin* folder) that usually inherit from eithThe statistics APIs are implemented as INGInious pages in the pages.py  file (inside the plugin folder) that usually inherit from either UserStatisticsApi or StatisticsAdminApi; depending on the type if the statistics are aimed towards users or only towards administrators.
+  The statistics APIs are implemented as INGInious pages in the pages.py  file (inside the plugin folder) that usually inherit from either UserStatisticsApi or StatisticsAdminApi; depending on the type if the statistics are aimed towards users or only towards administrators.
 
-  In general, the APIs have to make a query to the Data Base (MongoDB). To understand in overall the Data Base structure, the collections where are 'extracted' the statistics are user_tasks (which stores information summing up all the submissions from a student, including the final grade for that task) and submissions (all the submissions with the corresponding grade).
-
-  If your class inherit from UserStatisticsAPI, you must to implement the statistics method (in some cases override validate_parameters), and for the case if you inherit from StatisticsAdminApi you must to override the API_GET method. In both cases, the method has to return a tuple with the HTTP code state (generally is 200, that denotes exit) and the response object (that is transformable to JSON).er *UserStatisticsApi* or *StatisticsAdminApi*; depending on the type if the statistics are aimed towards users or only towards administrators.
+  If your class inherit from UserStatisticsAPI, you must to implement the statistics method (in some cases override validate_parameters), and for the case if you inherit from StatisticsAdminApi you must to override the API_GET method. In both cases, the method has to return a tuple with the HTTP code state (generally is 200, that denotes exit) and the response object (that is transformable to JSON).
 
   In general, the APIs have to make a query to the Data Base (*MongoDB*). To understand in overall the Data Base structure, the collections where are 'extracted' the statistics are **user_tasks** (which stores information summing up all the submissions from a student, including the final grade for that task) and **submissions** (all the submissions with the corresponding grade).
 

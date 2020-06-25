@@ -19,4 +19,5 @@
    * [How to set up HTTPS](How-to-set-up-HTTPS)
    * [How to set up automatic backups](How-to-set-up-automatic-backups)
    * [How to create statistics](How-to-create-statistics)
+   * [How to create new analytics](How-to-create-analytics)
    * [How to create a new container](How-to-create-a-new-container)
