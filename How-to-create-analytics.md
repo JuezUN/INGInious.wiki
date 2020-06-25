@@ -72,10 +72,10 @@ Here is and example of how this request is done to send visits from **User stati
 ```js
 $.post('/api/analytics/', {
     service: {
-    	key: "user_statistics",
+        key: "user_statistics",
         name: "User statistics"
-	},
-	course_id: getCourseId(),
+    },
+    course_id: getCourseId(),
 });
 ```
 
@@ -83,11 +83,11 @@ In general the request payload most be the next Json object:
 
 ```json
 {
-	"service": {
-    	"key": "service_key",
+    "service": {
+        "key": "service_key",
         "name": "Service name"
     },
-	"course_id": "Course ID"
+    "course_id": "Course ID"
 }
 ```
 
