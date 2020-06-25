@@ -42,12 +42,12 @@ Here are described the two collections that this plug-in uses:
 
   ```json
   {
-      _id: ObjectId('5eda87ca58929ce8fe7ac360'),
-      date: ISODate('2020-06-05T12:58:34.863Z'),
-      username: 'user',
-      service: 'admin_statistics',
-      session_id: '0335405e8924928995f59c028505a180cf059596',
-      course_id: 'pc-group18_2020_1'
+      "_id": "ObjectId('5eda87ca58929ce8fe7ac360')",
+      "date": "ISODate('2020-06-05T12:58:34.863Z')",
+      "username": "user",
+      "service": "admin_statistics",
+      "session_id": "0335405e8924928995f59c028505a180cf059596",
+      "course_id": "pc-group18_2020_1"
   }
   ```
 
@@ -55,9 +55,9 @@ Here are described the two collections that this plug-in uses:
 
   ```json
   {
-      _id: ObjectId('5eda87ca58929ce8fe7ac361'),
-      service_name: 'Course admin statistics',
-      service_key: 'admin_statistics'
+      "_id": "ObjectId('5eda87ca58929ce8fe7ac361')",
+      "service_name": "Course admin statistics",
+      "service_key": "admin_statistics"
   }
   ```
 
@@ -83,11 +83,11 @@ In general the request payload most be the next Json object:
 
 ```json
 {
-	service: {
-    	key: "service_key",
-        name: "Service name"
+	"service": {
+    	"key": "service_key",
+        "name": "Service name"
     },
-	course_id: "Course ID"
+	"course_id": "Course ID"
 }
 ```
 
@@ -107,7 +107,7 @@ This process involve two main steps:
 
 * #### Create API:
 
-  Anlytics APIs are implemented as INGInious pages in the pages.py  file (inside the plugin folder). These APIs inherit from `SuperadminAPI` to allow only request from superadmin users. In the folder *inginious/frontend/plugins/analytics/api/ *are located the current implemented APIs.
+  Analytics APIs are implemented as UNCode pages in the pages.py  file (inside the plug-in folder). These APIs inherit from `SuperadminAPI` to allow only request from superadmin users. In the folder *inginious/frontend/plugins/analytics/api/ *are located the current implemented APIs.
 
   If your class inherit from `SuperadminAPI`, you must override the `API_GET` method. The method has to return a tuple with the HTTP code state (generally 200) and the response object (that is transformable to JSON). In general, the APIs have to generate a query to the Data Base (MongoDB). That way, the returned data is reduced and almost processed for the plot. This reduces the response payload, making the rendering much faster. 
 
