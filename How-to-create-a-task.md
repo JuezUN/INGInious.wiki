@@ -99,7 +99,9 @@ Follow next steps to create this type of tasks:
    Here you configure how the task is going to be graded and executed:
 
    - *Generate grader automatically*: **make sure it is checked** as this tells UNCode to automatically generate all configurations files to grade the code and give the student the desired feedback.
+
    - *Show runtime errors*: In case it is not checked, the student's result is either ACCEPTED or WRONG_ANSWER. If checked, it shows additional errors like RUNTIME_ERROR or TIME_LIMIT_EXCEEDED.
+
    - **Datasets**: In case your task requires additional files, such as datasets, it is necessary that the grading environment have access to these files. For that, you've got two options:
      - Upload the file: In case the file is small (< 1 MB), you are able to upload the file in *Task files* tab.
      - Set *Dataset URL* and *Dataset filename* fields so the file in the given URL is downloaded only once before grading the submission. For that it is necessary to set a name to the file so you will be able to loaded in the grading code.  
@@ -136,9 +138,9 @@ Follow next steps to create this type of tasks:
 
         Here are some images of a already configured task:
 
-     ![1598401305812](/home/cristian/Desktop/UNAL/UNCode/UNCode_code/INGInious.wiki/assets/notebook_task.png)
+     ![1598401305812](assets/notebook_task.png)
 
-     ![1598401633528](/home/cristian/Desktop/UNAL/UNCode/UNCode_code/INGInious.wiki/assets/notebook_task2.png)
+     ![1598401633528](assets/notebook_task2.png)
 
 5. Once you are done with the settings, save the task and test everything is correct and your solution code runs and gives the expected result.
 
