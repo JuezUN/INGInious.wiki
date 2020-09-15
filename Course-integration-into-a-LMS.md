@@ -40,7 +40,7 @@ Now that the course is configured to allow LTI connections from a LMS. You must 
 
 ## Notes
 
-- When students enter to the activity through the LMS for the first time, they must create an account on UNCode firstly and they can then login. After that, a LTI Binding process and the student is automatically registered on the course.
+- When students enter to the activity through the LMS for the first time, they must create an account on UNCode firstly and then, they can then login. After that, a LTI Binding process is done and the student is automatically registered on the course.
 
   The email, username or passwords are not necessary to be equal on UNCode and the LMS.
 
