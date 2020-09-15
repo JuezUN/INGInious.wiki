@@ -4,6 +4,7 @@
   * [Common problems](Common-problems)
 * **User's Documentation:**
    - [Course administration](Course-administration)
+   - [Set up course on Moodle](Course-integration-into-a-LMS)
      - Tasks:
        - [How to create a task?](How-to-create-a-task)
        - [How to assess a project](How-to-assess-a-project)
