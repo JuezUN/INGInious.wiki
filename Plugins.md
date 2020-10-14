@@ -27,7 +27,7 @@ To enable the plugin, add to your configuration file:
 ```yaml
 plugins:
   - plugin_module: inginious.frontend.plugins.code_preview
-	use_minified: false # true as default
+    use_minified: false # true as default
 ```
 
 Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
@@ -41,7 +41,7 @@ To enable the plugin, add to your configuration file:
 ```yaml
 plugins:
   - plugin_module: inginious.frontend.plugins.custom_input
-	use_minified: false # true as default
+    use_minified: false # true as default
 ```
 
 Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
@@ -55,7 +55,7 @@ To enable the plugin, add to your configuration file:
 ```yaml
 plugins:
   - plugin_module: inginious.frontend.plugins.custom_input
-	use_minified: False # true as default
+    use_minified: False # true as default
 ```
 
 Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
@@ -94,7 +94,7 @@ To enable the plugin, add to your configuration file:
 ```yaml
 plugins:
   - plugin_module: inginious.frontend.plugins.plagiarism
-	use_minified: false # true as default
+    use_minified: false # true as default
 ```
 
 Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
@@ -110,7 +110,7 @@ To enable the plugin, add to your configuration file:
 ```yaml
 plugins:
   - plugin_module: inginious.frontend.plugins.problem_bank
-	use_minified: false # true as default
+    use_minified: false # true as default
 ```
 
 Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
@@ -124,7 +124,7 @@ Plugin adds a button in the **students** page in course administration menu. Wit
 ```yaml
 plugins:
   - plugin_module: inginious.frontend.plugins.register_students
-	use_minified: false # true as default
+    use_minified: false # true as default
 ```
 
 Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
@@ -138,7 +138,7 @@ Show plots about the course and add a page to students to see plots about their 
 ```yaml
 plugins:
   - plugin_module: inginious.frontend.plugins.register_students
-	use_minified: false # true as default
+    use_minified: false # true as default
 ```
 
 Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
@@ -163,7 +163,7 @@ As UNCode is maintained and used at the National University of Colombia, it is m
 ```yaml
 plugins:
   - plugin_module: inginious.frontend.plugins.register_students
-	use_minified: false # true as default
+    use_minified: false # true as default
 ```
 
 Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
@@ -177,9 +177,9 @@ This is a plugin which makes several changes over INGInious, these changes are o
 ```yaml
 plugins:
   - plugin_module: inginious.frontend.plugins.register_students
-	used_grading_environments: ["multiple_languages", "HDL", "Data Science", "Notebook"] # Add others you think you'll need
+    used_grading_environments: ["multiple_languages", "HDL", "Data Science", "Notebook"] # Add others you think you'll need
     used_subproblem_types: ["code_multiple_languages", "code_file_multiple_languages", "notebook_file"] # Add others you think you'll need
-	use_minified: false # true as default
+    use_minified: false # true as default
 ```
 
 There some parameters to setup this plugin:
