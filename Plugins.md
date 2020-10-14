@@ -12,8 +12,8 @@ To enable the plugin, add to your configuration file:
 
 ```yaml
 plugins:
-	- plugin_module: inginious.frontend.plugins.analytics
-	  use_minified: false # true as default
+  - plugin_module: inginious.frontend.plugins.analytics
+	use_minified: false # true as default
 ```
 
 Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`. 
@@ -26,8 +26,8 @@ To enable the plugin, add to your configuration file:
 
 ```yaml
 plugins:
-	- plugin_module: inginious.frontend.plugins.code_preview
-	  use_minified: false # true as default
+  - plugin_module: inginious.frontend.plugins.code_preview
+	use_minified: false # true as default
 ```
 
 Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
@@ -40,8 +40,8 @@ To enable the plugin, add to your configuration file:
 
 ```yaml
 plugins:
-	- plugin_module: inginious.frontend.plugins.custom_input
-	  use_minified: false # true as default
+  - plugin_module: inginious.frontend.plugins.custom_input
+	use_minified: false # true as default
 ```
 
 Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
@@ -54,8 +54,8 @@ To enable the plugin, add to your configuration file:
 
 ```yaml
 plugins:
-	- plugin_module: inginious.frontend.plugins.custom_input
-	  use_minified: False # true as default
+  - plugin_module: inginious.frontend.plugins.custom_input
+	use_minified: False # true as default
 ```
 
 Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
@@ -70,11 +70,11 @@ Additionally, the Linter and Python tutor are integrated here, thus, the linter 
 
 ```yaml
 plugins:
-	- plugin_module: inginious.frontend.plugins.multilang
-      linter_url: "http://localhost:4567" # Set the linter URL
-      python_tutor_url: "http://localhost:8003" # Set the Python tutor URL
-      use_wavedrom: true
-      use_minified: false # true as default
+  - plugin_module: inginious.frontend.plugins.multilang
+    linter_url: "http://localhost:4567" # Set the linter URL
+    python_tutor_url: "http://localhost:8003" # Set the Python tutor URL
+    use_wavedrom: true
+    use_minified: false # true as default
 ```
 This plugin has several parameters in configuration file:
 
@@ -93,8 +93,8 @@ To enable the plugin, add to your configuration file:
 
 ```yaml
 plugins:
-	- plugin_module: inginious.frontend.plugins.plagiarism
-	  use_minified: false # true as default
+  - plugin_module: inginious.frontend.plugins.plagiarism
+	use_minified: false # true as default
 ```
 
 Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
@@ -109,8 +109,8 @@ To enable the plugin, add to your configuration file:
 
 ```yaml
 plugins:
-	- plugin_module: inginious.frontend.plugins.problem_bank
-	  use_minified: false # true as default
+  - plugin_module: inginious.frontend.plugins.problem_bank
+	use_minified: false # true as default
 ```
 
 Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
@@ -123,8 +123,8 @@ Plugin adds a button in the **students** page in course administration menu. Wit
 
 ```yaml
 plugins:
-	- plugin_module: inginious.frontend.plugins.register_students
-	  use_minified: false # true as default
+  - plugin_module: inginious.frontend.plugins.register_students
+	use_minified: false # true as default
 ```
 
 Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
@@ -137,8 +137,8 @@ Show plots about the course and add a page to students to see plots about their 
 
 ```yaml
 plugins:
-	- plugin_module: inginious.frontend.plugins.register_students
-	  use_minified: false # true as default
+  - plugin_module: inginious.frontend.plugins.register_students
+	use_minified: false # true as default
 ```
 
 Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
@@ -146,6 +146,13 @@ Set the option `use_minified` to `false` in case you do not want to use the mini
 ## Task cache
 
 Plugin to store some information related to the each task in DB. This is good to avoid a query to the file system to retrieve tasks information from several tasks. This adds a collection to the Data Base called `tasks_cache`. This collection is currently used by the *Problem Bank* plugin to search tasks and its information. 
+
+To enable the plugin, add to your configuration file:
+
+```yaml
+plugins:
+  - plugin_module: inginious.frontend.plugins.task_cache
+```
 
 ## UN template
 
@@ -155,8 +162,8 @@ As UNCode is maintained and used at the National University of Colombia, it is m
 
 ```yaml
 plugins:
-	- plugin_module: inginious.frontend.plugins.register_students
-	  use_minified: false # true as default
+  - plugin_module: inginious.frontend.plugins.register_students
+	use_minified: false # true as default
 ```
 
 Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
@@ -169,10 +176,10 @@ This is a plugin which makes several changes over INGInious, these changes are o
 
 ```yaml
 plugins:
-	- plugin_module: inginious.frontend.plugins.register_students
-	  used_grading_environments: ["multiple_languages", "HDL", "Data Science", "Notebook"] # Add others you think you'll need
-      used_subproblem_types: ["code_multiple_languages", "code_file_multiple_languages", "notebook_file"] # Add others you think you'll need
-	  use_minified: false # true as default
+  - plugin_module: inginious.frontend.plugins.register_students
+	used_grading_environments: ["multiple_languages", "HDL", "Data Science", "Notebook"] # Add others you think you'll need
+    used_subproblem_types: ["code_multiple_languages", "code_file_multiple_languages", "notebook_file"] # Add others you think you'll need
+	use_minified: false # true as default
 ```
 
 There some parameters to setup this plugin:
