@@ -13,7 +13,7 @@ To enable the plugin, add to your configuration file:
 ```yaml
 plugins:
   - plugin_module: inginious.frontend.plugins.analytics
-	use_minified: false # true as default
+    use_minified: false # true as default
 ```
 
 Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`. 
