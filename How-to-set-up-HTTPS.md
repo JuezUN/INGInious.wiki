@@ -1,5 +1,5 @@
-# How to set up HTTPS
-This document shows how to set up the HTTPS on production server. For this, we are going to use [Certbot](https://certbot.eff.org/docs/) on Nginx deploying [Let's Enctrypt](https://letsencrypt.org/) certificates. This help us to install the certificates and necessary stuff to have the website on HTTPS.
+# How to set up HTTPS on your server
+This document shows how to setup *HTTPS* on your production server. For this, we are going to use [Certbot](https://certbot.eff.org/docs/) on Nginx deploying [Let's Enctrypt](https://letsencrypt.org/) certificates. This helps us to install the certificates and necessary stuff to have the website on HTTPS. Also, make sure you already have a domain for your server, as this Certbot does not work for IPs.
 
 ### Install
 

@@ -1,0 +1,182 @@
+# UNCode Plugins
+
+This section describes each plugin we have developed to increase the features on UNCode with respect INGInious. In case the plugin is not listed here, please check the [INGInious plugins reference](https://inginious.readthedocs.io/en/v0.5/install_doc/config_reference.html#plugins), which explains the other plugins that are available in the INGInious base code. To add a new plugin, see: [How to create plugins](How-to-create-plugins).
+
+## Analytics
+
+Plugin created to keep track of several tools and plugins in UNCode, to understand which tools or plugins are being used the most or the less, for instance, Python tutor or Notebook submissions. This plugin is only available for superadmins and the can access it in the right top menu, in the option `analytics`. In this page, they can see several plots about the usage of the currently being tracked tools, as well as filtering the plots.
+
+To track a determined tool or service inside UNCode, when for instance, the *submit* button is used, it should send a request and this service is now recorded. For that, this plugin adds two new collections in Mongo, `services` and `analytics` to track new services and track the visits for each service. See the [database structure](Data-base-structure) to understand more about the used collections, and to learn how to track new services, see: [How to create analytics](How-to-create-analytics).
+
+To enable the plugin, add to your configuration file:
+
+```yaml
+plugins:
+	- plugin_module: inginious.frontend.plugins.analytics
+	  use_minified: false # true as default
+```
+
+Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`. 
+
+## Code preview
+
+This plugin adds a new configuration tab to the task settings, this tab allows instructors to select a code template for each language, thus, students see a initial template that they can use to start solving the task, for the different allowed languages.
+
+To enable the plugin, add to your configuration file:
+
+```yaml
+plugins:
+	- plugin_module: inginious.frontend.plugins.code_preview
+	  use_minified: false # true as default
+```
+
+Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
+
+## Custom input
+
+This plugin adds a field in the task view, to allow students test their code with their own tests and check whether their code is right or not. This plugin is completely correlated to `multilang` plugins, thus, to add this plugin, `multilang` must be active also.
+
+To enable the plugin, add to your configuration file:
+
+```yaml
+plugins:
+	- plugin_module: inginious.frontend.plugins.custom_input
+	  use_minified: false # true as default
+```
+
+Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
+
+## Grader generator
+
+This adds a tab to the task configuration page, this tab helps the instructor to automatically create the configuration files to grade the submissions. This is supported for Multilang, Datascience, HDL and Notebook submissions, for each type of task, there is a specific user interface as it is different for each type. Go to [How to create a task](How-to-create-a-task), for a deeper understanding on how to use this grade generator.
+
+To enable the plugin, add to your configuration file:
+
+```yaml
+plugins:
+	- plugin_module: inginious.frontend.plugins.custom_input
+	  use_minified: False # true as default
+```
+
+Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
+
+## Multilang
+
+The goal of this plugin is to add new type of subproblems to UNCode, to allow the correct task configuration and allow students to upload code. This adds the type of subproblems to allow students to upload their code there, or upload file projects, such as .zip files with multiple scripts, and notebook submissions.
+
+Additionally, the Linter and Python tutor are integrated here, thus, the linter shows some hints to students about how to improve their code, and the Python tutor modal is added to embed this service. See the documentation about [Python tutor](Python-tutor) and [Linter](Linter) to view how they work and how these services are consumed by UNCode.
+
+ To enable the plugin, add to your configuration file:
+
+```yaml
+plugins:
+	- plugin_module: inginious.frontend.plugins.multilang
+      linter_url: "http://localhost:4567" # Set the linter URL
+      python_tutor_url: "http://localhost:8003" # Set the Python tutor URL
+      use_wavedrom: true
+      use_minified: false # true as default
+```
+This plugin has several parameters in configuration file:
+
+- `linter_url` is the URL where the linter service is listening for requests, if the parameter is not set, by default is a empty value.  The example above, the service is in `locahost` in the port `4567`, but you (probably) will change this.
+- `python_tutor_url` is the URL where the python tutor service is listening for requests, if the parameter is not set, by default is a empty value. In the example above, the service is in `locahost` in the port `8003`, but you (probably) will change this.
+- Set to `true` to `use_wavedrom`, this is a option for HDL tasks to show some additional feedback to students, in case is false, the JavaScript related scripts are not loaded.
+- Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
+
+## Plagiarism
+
+Plugin adds a new option in the course administration menu. This allows course administrators to run plagiarism checks over the different tasks in different languages, also, the user can upload a template file in case the students used a base code to solve the task. The comparison is done using the software [JPlag](https://github.com/jplag/jplag). The supported languages are C, C++, Java and Python. Also HDL, Verilog and Jupyter Notebook plagiarism checks are allowed, although, the comparison is done as text rather than code.
+
+This plugin adds a new collection to the Data Base called `plagiarism_checks`, where all the checks are store with the results.
+
+To enable the plugin, add to your configuration file:
+
+```yaml
+plugins:
+	- plugin_module: inginious.frontend.plugins.plagiarism
+	  use_minified: false # true as default
+```
+
+Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
+
+## Problem bank
+
+Problem bank allows course administrators to copy tasks that are public for that to their course. Also, instructors can add their course to allow other users to copy their tasks. The user interface was developed using *ReactJS*.
+
+A collection in Data Base is added: `problem_banks`, where the courses that are public to copy tasks from are set here.
+
+To enable the plugin, add to your configuration file:
+
+```yaml
+plugins:
+	- plugin_module: inginious.frontend.plugins.problem_bank
+	  use_minified: false # true as default
+```
+
+Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
+
+## Register students
+
+Plugin adds a button in the **students** page in course administration menu. With this, instructors can load a `.csv` file with the students' name, last name, username and email to enroll in the course several students. In case a student is not registered yet on UNCode, it is registered and an email is sent with some initial information and their credentials. Additionally, it can be selected the language of the email (i.e. Spanish).
+
+ To enable the plugin, add to your configuration file:
+
+```yaml
+plugins:
+	- plugin_module: inginious.frontend.plugins.register_students
+	  use_minified: false # true as default
+```
+
+Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
+
+## Statistics
+
+Show plots about the course and add a page to students to see plots about their performance along several courses. The students' statistics allow the students to understand more their performance in several courses, with the different feedbacks and grades obtained for all the tasks they have tried. In the course, a option in the course administration menu is added, there, administrators can see some plots about the course, check the feedback and grades for each task and see the different submissions for task.
+
+ To enable the plugin, add to your configuration file:
+
+```yaml
+plugins:
+	- plugin_module: inginious.frontend.plugins.register_students
+	  use_minified: false # true as default
+```
+
+Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
+
+## Task cache
+
+Plugin to store some information related to the each task in DB. This is good to avoid a query to the file system to retrieve tasks information from several tasks. This adds a collection to the Data Base called `tasks_cache`. This collection is currently used by the *Problem Bank* plugin to search tasks and its information. 
+
+## UN template
+
+As UNCode is maintained and used at the National University of Colombia, it is mandatory to use some templates, such as the header and footer that all web applications at the university use. This plugin is in charge of only adding this template. You can remove deactivate this in case you do not want this is shown on your deployment.
+
+ To enable the plugin, add to your configuration file:
+
+```yaml
+plugins:
+	- plugin_module: inginious.frontend.plugins.register_students
+	  use_minified: false # true as default
+```
+
+Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
+
+## UNCode
+
+This is a plugin which makes several changes over INGInious, these changes are only related to frontend modifications and additions, such as the UNCode logo and some helper modals for instructors and students. You can deactivate this plugin in case you do not want these additions.
+
+ To enable the plugin, add to your configuration file:
+
+```yaml
+plugins:
+	- plugin_module: inginious.frontend.plugins.register_students
+	  used_grading_environments: ["multiple_languages", "HDL", "Data Science", "Notebook"] # Add others you think you'll need
+      used_subproblem_types: ["code_multiple_languages", "code_file_multiple_languages", "notebook_file"] # Add others you think you'll need
+	  use_minified: false # true as default
+```
+
+There some parameters to setup this plugin:
+
+- `used_grading_environments` to select which grading environments are used, this is due to some other grading environments that are not used on UNCode, thus, the ones not listed here, are not shown. Also, in case this option is not set, all grading environments are shown.
+- `used_subproblem_types` is similar to the previous option, although, this is only related to subproblems that you want to show and allow the task creation.
+- Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.

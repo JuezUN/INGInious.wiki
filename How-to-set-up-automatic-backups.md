@@ -1,13 +1,15 @@
 # How to set up automatic backups
-In UNCode we have to separate places where backups are done, a GitLab repository containing the task and course files and the Database backs up in Google Drive, here you will know how to set up the different automatic backups. However, both of them use cron jobs to does every certain time:
+In UNCode we have two separate places where backups are done, a GitLab repository containing the task and course files and the Database backups in Google Drive, here you will know how to set up the different automatic backups for your production server, with the help of **cron jobs**.
 
-### Automatic backup for database
+## Database automatic backups
 
-To backup the Mongo DB, you need to have a Google account to store your data in Google Drive. Once you can are ready, follow the next steps:
+For this process, we use [GDrive](https://github.com/prasmussen/gdrive) to store the corresponding backups on Google Drive. To backup the DB, you need to have a Google account to store your data on Google Drive. Once this requirement is accomplished, follow the next steps:
 
 1. In the [Deployment](https://github.com/JuezUN/Deployment) repository you will find a file called *install_gdrive_db_backup.sh*, this file does the necessary steps to install this script:
 
    ```bash
+   wget https://raw.githubusercontent.com/JuezUN/Deployment/master/install_gdrive_db_backup.sh
+   chmod +x install_gdrive_db_backup.sh
    ./install_gdrive_db_backup.sh
    ```
 
@@ -22,19 +24,21 @@ To backup the Mongo DB, you need to have a Google account to store your data in 
    After this. you are ready to set up the cron jobs.
 
 
-3. **Cron to automatize backup**
+3. **Cron job to automatize backup**
 
-   This cron will be run every Monday at 4 am, so not many users are using UNCode. However, feel free to create your own crons.  
+   This cron will be run every Monday at 4 am, as not many users are using UNCode. However, feel free to create your own crons.
 
    1. Check [documentation about uncode_database_backups](https://github.com/JuezUN/Deployment/tree/master/uncode_scripts) to see how to use the script.
 
-   2. Add the next cron running:
+   2. Run the next command to open the `crontab`
 
       ```bash
       sudo crontab -e
       ```
 
-      ```
+      Add the next cron in the opened file:
+
+      ```bash
       0 4 * * 1 cd /your/backup/local/repo/ && /usr/bin/uncode_database_backup create && /usr/bin/uncode_database_backup upload
       ```
 
