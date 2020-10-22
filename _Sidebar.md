@@ -1,10 +1,5 @@
-* [Home](Home)
-* **UNCode deployment:**
-  * [Install and deploy UNCode](Install-UNCode)
-    * [Common problems](Common-problems)
-  * [How to set up HTTPS](How-to-set-up-HTTPS)
-  * [How to set up automatic backups](How-to-set-up-automatic-backups)
-* **User's Documentation:**
+* [**Home**](Home)
+* **User's Documentation**
    - [Course administration](Course-administration)
    - [Course integration into a LMS](Course-integration-into-a-LMS)
    - Tasks:
@@ -19,7 +14,7 @@
      * [Grading containers](Grading-containers)
      * [Python tutor](Python-tutor)
      * [Linter](Linter)
-   * [Start contributing](Start-contributing)
+   * [**Start contributing**](Start-contributing)
      * [How to create plugins](How-to-create-plugins)
      * [How to add a new subproblem for a task](How-to-add-a-new-subproblem-for-a-task)
      * [How to create a new container](How-to-create-a-new-container)
@@ -27,5 +22,10 @@
      * [How to create new analytics](How-to-create-analytics)
      * [Internationalization (i18n) - Translate messages](Update-translations)
      * [Minify plugins](Minify-plugins)
-   * Others
+   * **Deploy UNCode**
+     * [Install and deploy UNCode](Install-UNCode)
+       - [Common problems](Common-problems)
+     * [How to set up HTTPS](How-to-set-up-HTTPS)
+     * [How to set up automatic backups](How-to-set-up-automatic-backups)
+   * **Others**
      * [How to connect to VPN](How-to-connect-to-VPN)
