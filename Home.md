@@ -30,8 +30,8 @@ Docker containers are small virtual operating systems that provides isolation be
 
 As there are no hypervisor, the processes launched into the container are in fact directly run by the host operating system, which allows applications to be amazingly fast.
 
-Docker allow teachers to build new containers easily, to add new dependencies to the tests applied on the student’s code (see [How to create a new container](How-to-create-a-new-container.md)).
+Docker allow teachers to build new containers easily, to add new dependencies to the tests applied on the student’s code (see [How to create a new container](How-to-create-a-new-container)).
 
 ## Start Contributing
 
-Check the [documentation](start_contributing.md) we have to start contributing on UNCode. For a better understanding on UNCode, see [Understand UNCode](Understand-UNCode.md), as well as the [UNCode page](https://juezun.github.io/UNCode_page/), where more information about the project is available.
+Check the [documentation](Start-contributing) we have to start contributing on UNCode. For a better understanding on UNCode, see [Understand UNCode](Understand-UNCode), as well as the [UNCode page](https://juezun.github.io/UNCode_page/), where more information about the project is available.
