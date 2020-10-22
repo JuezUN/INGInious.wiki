@@ -22,10 +22,10 @@
      * [How to create new analytics](How-to-create-analytics)
      * [Internationalization (i18n) - Translate messages](Update-translations)
      * [Minify plugins](Minify-plugins)
-   * **Deploy UNCode**
-     * [Install and deploy UNCode](Install-UNCode)
-       - [Common problems](Common-problems)
-     * [How to set up HTTPS](How-to-set-up-HTTPS)
-     * [How to set up automatic backups](How-to-set-up-automatic-backups)
-   * **Others**
-     * [How to connect to VPN](How-to-connect-to-VPN)
+* **Deploy UNCode**
+   * [Install and deploy UNCode](Install-UNCode)
+     - [Common problems](Common-problems)
+   * [How to set up HTTPS](How-to-set-up-HTTPS)
+   * [How to set up automatic backups](How-to-set-up-automatic-backups)
+* **Others**
+  * [How to connect to VPN](How-to-connect-to-VPN)
