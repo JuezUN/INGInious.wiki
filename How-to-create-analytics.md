@@ -33,12 +33,17 @@ As per previous concept, UNCode currently tracks the following services:
 - **Linter**: keeps track when user clicks on button that triggers linter.
 - **Python tutor**: this is fired when user clicks on button 'Visualize code' to open Python tutor tool.
 - **User statistics**: when a student opens their statistics page.
+- **Multiple languages - Code submission**
+- **Multiple languages - File submission**
+- **Data science - Code submission**
+- **Notebook submission**
+- **HDL - Code submission**
 
 ### Database
 
-Here are described the two collections that this plug-in uses:
+Here are described the two collections that this plugin uses:
 
-- **`analytics` collection:**  this collection stores all data from tracked services. Here is an example of document:
+- **`analytics` **  this collection stores all data from tracked services. Here is an example of document:
 
   ```json
   {
@@ -51,7 +56,7 @@ Here are described the two collections that this plug-in uses:
   }
   ```
 
-- **`services` collection:** this collection stores all tracked services. This is used to make easy the process to add new services to track and to know all different services. Here is an example of a store document:
+- **`services` :** this collection stores all tracked services. This is used to make easy the process to add new services to track and to know all different services. Here is an example of a store document:
 
   ```json
   {
@@ -67,7 +72,7 @@ Here are described the two collections that this plug-in uses:
 
 As explained before, a visit to a service is generate by a `POST` request to the endpoint `/api/analytics/`. For that, this request must be sent from UNCode Front-end, more specifically, using JavaScript. 
 
-Here is and example of how this request is done to send visits from **User statistics** (*inginious/frontend/plugins/statistcs/pages/user_statistics.html*):
+Here is and example of how this request is done to send visits from **User statistics** (`inginious/frontend/plugins/statistcs/pages/user_statistics.html`):
 
 ```js
 $.post('/api/analytics/', {

@@ -1,7 +1,50 @@
 # How to create plugins
 
-INGInious provides a simple plugin system that allow to register some hooks to extend existing features, create newfrontend pages and features, and add new authentication methods.
+UNCode, and as per the design of INGInious, provides a simple plugin system that allow to register some hooks to extend existing features, create new frontend pages and features, add new authentication methods, subproblem types, among others.
 
-Hooks actually call callback functions that you indicated with the `add_hook` method from `HookManager`. Please note that all hooks may be called by another thread, so all actions done into a hook have to be thread-safe.
+As mentioned in other pages, there are several plugins that either us or INGInious have developed to extend the functionality initially provided by INGInious. See the current [developed plugins](Plugins). Additionally, to avoid doing big changes on the INGInous base code, the development of UNCode is pretty much based on adding plugins; if a new utility or functionality want to be added, add a new plugin or modify one of the current developed plugins.
 
-To see how to create a plugin and more information please refer to [creating plugins](https://inginious.readthedocs.io/en/v0.5/dev_doc/plugins.html) from the original documentation.
+Thus, in a plugin you can add or call `hooks`, which is actually a callback function that you indicated with the `add_hook` method from `HookManager`. Please note that all hooks may be called by another thread, so all actions done into a hook have to be thread-safe.
+
+## Tutorial
+
+To see how to create a plugin and more information please refer to [creating plugins](https://inginious.readthedocs.io/en/v0.5/dev_doc/plugins.html#tutorial) in INGInious documentation.  Additionally, bear in mind the next:
+
+- Update the `MANIFIEST.in` file with the new plugin, this is to allow production server to download this new plugin: `recursive-include inginious/frontend/plugins/<plugin_name> *`.
+
+- The folder `/plugins/utils` contains some utilities you can use to, to for instance, add security to API, among other utilities you can use for your plugins.
+
+- To add a new API or page to UNCode, use the `add_page` method of `PluginManager`.
+
+- Use the hooks `javascript_footer`, `javascript_header`, `css` to add static files.
+
+- In case there are some static files in the plugin, as a page to be able to access them, for instance: `plugin_manager.add_page(r'/<plugin_name>/static/(.*)', create_static_resource_page('<static_dir_path>'))`, where `create_static_resource_page` function is located in the `utils/` folder.
+
+- The directory hierarchy of your page should follow next structure, remember to use good and understandable names for the files:
+
+  ```
+  <plugin_name>/
+  	pages/ -> Contains new pages, and apis added via Python
+  		api/ -> API files in python
+  		templates/ -> html templates for the pages
+  		__init__.py -> generally empty file but necessary
+      static/ -> This file must contain static files like js, css and others
+          css/
+          js/
+          images/
+          ...
+          ...
+  	<file1>.py -> other file (optional)
+  	<file2>.py -> other file (optional)
+  	__init__.py -> file that initializes the plugin and its configuration.
+  ```
+
+Remember to see the other plugins to understand more how they work and their structure.
+
+## Hooks
+
+As mentioned, you can use some hooks that are already added or create new ones to hook on UNCode for new features. See the [hooks list](https://inginious.readthedocs.io/en/v0.5/dev_doc/plugins.html#list-of-hooks) to understand how and when to use them. Additionally, there some few additional hooks that are not listed there. Check inside the plugins to see if there is a hook that might work for you.
+
+## Minify static files
+
+In order to reduce static files' size, static files like js and css must be minified. Check the [minify plugins documentation](Minify-plugins) to see how to either update the corresponding files or just run the minifier to update the min files. This is mandatory for all plugins, do not forget to do this.

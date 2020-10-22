@@ -25,7 +25,7 @@
      * [How to create a new container](How-to-create-a-new-container)
      * [How to create statistics](How-to-create-statistics)
      * [How to create new analytics](How-to-create-analytics)
-     * [Update translations - i18n](Update-translations)
+     * [Internationalization (i18n) - Translate messages](Update-translations)
      * [Minify plugins](Minify-plugins)
    * Others
      * [How to connect to VPN](How-to-connect-to-VPN)

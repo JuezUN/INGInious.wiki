@@ -22,7 +22,7 @@ UNCode comes with three distinct parts, the **backend**, the **docker agent** an
 
 UNCode also provides a **frontend**, which uses MongoDB as database. The frontend is in fact an extension of the backend and allows students to work directly on a website. This frontend also provides statistics and management tools for the instructors. Due to the design of UNCode, more functionalities can be added trough plugins. This is the development workflow we have followed to add new features, adding plugins to the code base, and that way, we avoid changing the code base. In the next image, are presented the different features and plugins we have added on UNCode.
 
-![UNCode Architecture](assets/images/UNCode_Architectur.png)
+![UNCode Architecture](assets/images/UNCode-framework.png)
 
 ### Automatic grader
 
