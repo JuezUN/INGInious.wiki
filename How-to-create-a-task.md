@@ -1,4 +1,4 @@
-# How to create a task?
+# How to create a task
 
 This is intended to illustrate the steps you should/must follow to create a task with the necessary settings.
 
@@ -30,29 +30,23 @@ This is intended to illustrate the steps you should/must follow to create a task
 2. **Create a subproblem**:
     This subproblem lets you pick the programming languages for the task among other settings. 
 
-  1. Set the subproblem ID (this ID may be the same ID as the task ID or whatever you want).
+  3. Set the subproblem ID (this ID may be the same ID as the task ID or whatever you want).
 
-  2. Select the *problem type*, you should choose between *Code multiple languages* and *Code file multiple 
-    languages*. This problem types are explained below:
-    
+  4. Select the *problem type*, you should choose between *Code multiple languages* and *Code file multiple languages*. These problem types are explained below:
+
     - Code multiple languages: This kind of task student must paste their code selecting the language.
+
     - Code file multiple languages: for this type student is allowed to submit or send a project, this project is composed by multiple files (e.g. An ANTLR project).
 
-  3. Then you can click on 'add' button. As next step select the languages you want for your tasks, so the 
-    students can submit the code using the selected languages.
+    Then you can click on 'add' button. As next step select the languages you want for your tasks, so the students can submit the code using the selected languages.
 
-  4. In case the subproblem type is *Code file multiple languages*, you should set the available extension 
-    files and the maxim file size.
+5. In case the subproblem type is *Code file multiple languages*, you should set the available extension files and the maxim file size. See [How to submit a multilang code file task](How-to-assess-a-project), as the files must have a specific extension and structure.
 
-3. The **Task files** is the place where you put the necessary input/output files, files that will be used 
-    to assess the submissions. 
+6. The **Task files** is the place where you put the necessary input/output files, files that will be used to assess the submissions. Following that, you can create a new file or upload one. Every input file will be a test case and an output file is used to compare with the output of student's code to check equality.  We suggest to name these files as *number_test_case.in*  for the case of input files (e.g. **1.in**) and *number_test_case.out* (e.g. **1.out**) as they automatically will be paired, reducing time in the next step. 
 
-  Following that, you can create a new file or upload one. Every input file 
-  will be a test case and an output file is used to compare with the output of student's code to check equality.  We suggest to name these files as *number_test_case.in*  for the case of input files (e.g. **1.in**) and *number_test_case.out* (e.g. **1.out**) as they automatically will be paired, reducing time in the next step. 
+   However you are free to name them as you want. Also, it would be a good idea to upload the solution code for the task.
 
-  However you are free to name them as you want. Also, it would be a good idea to upload the solution code for the task.
-
-4. Create the **Grader**:
+7. Create the **Grader**:
 
    Here you must configure how the task is going to be assessed:
 
@@ -65,15 +59,15 @@ This is intended to illustrate the steps you should/must follow to create a task
    - *Test cases section*: Here you can add all the test cases to test the task. Every test case corresponds to 
      an input/output files pair, being the files that you have added previously in *Task files* section. Once you add a test case you can set the **weight**; this the test case weight to calculate final grade. Also, you can check the option *Show differences* to show student more information when that test case returns WRONG ANSWER.
 
-5. **(Optional) Preview**: in case you want to show the students an initial template so they can use it as a start point to solve the problem, use this tab. For that you must upload a file with the language extension and add this preview.
+8. **(Optional) Preview**: in case you want to show the students an initial template so they can use it as a start point to solve the problem, use this tab. For that you must upload a file with the language extension and add this preview.
 
-  For example, if you allowed python, the template file must be name as *.py* and so on with all languages.
+     For example, if you allowed python, the template file must be name as *.py* and so on with all languages.
 
-6. Save the task and test!
+9. Save the task and test!
 
 ## Notebook task
 
-This is a different type of task where students are given a Jupyter Notebook template to be solved. Then they upload a *.ipynb* file with their solution and receive feedback from the automatic grader. Check this [Jupyter Notebook](https://drive.google.com/file/d/14wcrdFicQoPqRVDamUClv0CgWXcXvpGy/view?usp=sharing) example to understand more about Notebook tasks.
+This is a different type of task where students are given a Jupyter Notebook template to be solved. Then they upload a *.ipynb* file with their solution and receive feedback from the automatic grader. Check this [Jupyter Notebook](https://colab.research.google.com/drive/14wcrdFicQoPqRVDamUClv0CgWXcXvpGy) example to understand more about Notebook tasks and how to create the students' version of the notebook.
 
 Follow next steps to create this type of tasks:
 
@@ -150,7 +144,7 @@ Follow next steps to create this type of tasks:
 
 Coming soon...
 
-## Other Settings
+## Additional Settings
 
 **Tags** tab is intended to create/assign tags to the task so that way you can categorize and organize every task or your 
 students will see them.

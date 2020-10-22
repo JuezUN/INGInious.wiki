@@ -12,7 +12,11 @@ In order to use the Make program, must be written the file _Makefile_ in plain t
 
 [Make multiplefiles](assets/make_multiplefiles.pdf)
 
-
+<object data="/assets/make_multiplefiles.pdf" type="application/pdf" width="700px" height="700px">
+    <embed src="/assets/make_multiplefiles.pdf">
+        <p>This browser does not support PDFs. Please download the PDF to view it: <a href="/assets/make_multiplefiles.pdf">Download PDF</a>.</p>
+    </embed>
+</object>
 
 
 

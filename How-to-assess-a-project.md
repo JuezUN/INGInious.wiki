@@ -32,11 +32,9 @@ GCC and G++ 4.8.5 are already installed. To submit a C/C++ project, a _zip_ file
 
 Download and see the [C++ example](assets/project_examples/cpp_example.zip) for a better understanding.
 
-### Python
+### Python 3
 
-You can submit a project in either _Python 2.x or Python 3.x_. The only requirement is having a __main.py__ script which would be the entry-point for the application. You can include as many folders and sub-folders as you need. However, that the _main.py_ script must be put in the root of the compressed file.
-
-[Python2 zip example](assets/project_examples/Python2.zip)
+The only requirement is having a `main.py` script which would be the entry-point for the application. You can include as many folders and sub-folders as you need. However, that the `main.py` script must be put in the root of the compressed file.
 
 [Python3 zip example](assets/project_examples/Python3.zip)
 
@@ -45,8 +43,6 @@ Remember that the _zip_ file must contain directly the _main.py_ file. That is t
 ##### Compare
 
 ![](assets/images/How_to_assess_a_projecto_python.png)
-
-_Incorrect.zip_ (Left image) was compressed from outside while _Python2.zip_ (Right image and the correct one) was compressed from inside the project folder. In other words, **once the project is decompressed, we should have a file structure as if we were inside you project folder (not outside).**
 
 
 

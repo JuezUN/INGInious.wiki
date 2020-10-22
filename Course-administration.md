@@ -1,30 +1,29 @@
 # Course administration
 
-This page is intended to show how is to administrate a course and all the options that a course administrator can do.
+This page is intended to show how to administrate a course and all the options that a course administrator can do.
 
-As a course administrator, you can simply access its management page by clicking on *“Course administration”* in the main course page.
+As a course administrator, you can simply access its management page by clicking on *“Course administration”* when you access to the course on UNCode.
 
 ## Course settings
 
-You will see this page at the moment when you enter in the course administration. In this page, you can configure some things like: accessibility, access control, assign administrators or tutors, among others.
+You will see this page at the moment when you enter in the course administration. In this page, you can setup son settings such as: accessibility and visibility, access control, assign administrators or tutors, among others. In case you want to set your course to use LTI, to use it on platforms like Moodle or Edx, see [course integration into a LMS](Course-integration-into-a-LMS) documentation.
 
 ## Students
 
-In this page you will be able to:
+Here you are able to:
 
-- Add students to the course.
+- Add students to the course. This can be either by clicking setting the student's username or uploading a CSV file. The uploaded CSV file must have a specific structure and amount of columns, see the instructions there. This registers the students on UNCode in case that user is not register, and registers them on the course. This is very useful for large courses or with restricted access.
 - See some statistics for each student, where you can see the number of tasks tried and done plus the general grade.
 - For each student, you can view all their submissions, download the submissions, replay them (this is submit the code again) or unregister the student from the course.
-- Also, you have some general options to download all the submissions, *download csv* (this file will show the general stats like the grade for each task and student).
-- Related to teaching staff, you can do almost the same actions as with the students. 
+- Download all the submissions, *download csv* (this file will show the general stats like the grade for each task and student).
 
 ## Classrooms
 
-*Classrooms* are useful to administratively separate students following the same course. They offer separate statistics to help the teacher identify problems students may encounter in this particular context.
+*Classrooms* are useful to administratively separate students registered in the same course. They offer separate statistics to help the teacher identify problems that students may encounter in this particular context.
 
 Submissions *groups* can be set in classrooms and define a set of users that will submit together. Their submissions will contain as authors all the students that were members of the group at submission time. Note that students cannot collaborate with students from another classroom. In this case, please consider using only teams, as described below.
 
-#### Creation
+### Creation
 
 In the classroom list view, specify a classroom description, and click on“*Create new classroom*”. The newly created classroom will appear in the list.
 
@@ -32,7 +31,7 @@ To *edit* a classroom, click on the quick link “*Edit classroom*” located on
 
 The student list is entirely managed by drag-and-drop. You can create a new group on the same page, set its maximum size, and drag-and-drop ungrouped students or already grouped students in the newly created group.
 
-#### Course structure upload
+#### ### Course structure upload
 
 You can generate the course classroom or team structure with an external tool and then upload it on INGInious. This is done with a **YAML** file, which structure for classrooms or teams are similar and described below. The course structure can be upload on the classroom or team list view in the course administration.
 
@@ -65,19 +64,18 @@ You can generate the course classroom or team structure with an external tool an
   - *size*: the maximum group size
   - *students*:  the list of student usernames in this group
 
-#### Backup course structure
+### Backup course structure
 
 Course structures (classrooms) can be exported for backup or manual edition via the **classrooms** list page in the course administration pages. Simply click on the “*Download structure*” button. The downloaded file will have the same format as described above.
 
 ## Tasks
 
-This page you will see all the course's tasks, additionally you can do/see the following:
+Here you can create a new task, where you have to add the *task id*, this id can only have alphanumeric characters plus '-' or '_'. Once you click on *Create new task* button, it takes you to another page to setup the task. Please go to [How to create a task](How-to-create-a-task). Additionally, here you can:
 
-- You can create a new task, where you have to add the *task id*, this id can only has alphanumeric characters plus '-' or '_'. Once you click on *Create new task* button, it takes you to another page to add your settings. Please go to [How to create a task?](How-to-create-a-task)
-- See the number of students who viewed them at least one time, the number of tries, as well as the number of students who succeeded the task.
-- For every task, you can edit it ([How to create a task?](How-to-create-a-task)).
-- Additionally, you are able to view the results of every task, this shows the results for this task of each student, its grade, number of submissions and the actual submissions of each students on this task. Also, you can download a *csv file* where you will get more easily the grade for each student.
-- When you click on **Change task order** button, this is to change the order which the tasks are shown to the user. This is important to, for example, show the last created tasks in the top. 
+- See the number of students who viewed each at least one time, the number of tries, as well as the number of students who succeeded the task.
+- Edit every task, see [How to create a task](How-to-create-a-task)
+- View the results of each task, this shows the results for this task for each student, its grade, number of submissions and the actual submissions of each students on this task. Also, you can download a *csv file* with this information and task grades.
+- When you click on *Change task order* button, this is to change the order in the tasks are shown to the user. This is important to, for example, show the last created tasks at the top of the tasks list.
 
 ## View Submissions
 
@@ -85,11 +83,11 @@ In this page you will be able to generate a query selecting among some parameter
 
 ## Downloading submissions
 
-Student submissions can be downloaded from the ***Download submissions*** tab or the submission inspection page. You are able to only download the set of evaluation submissions (according to the task parameters) or all the submissions.
+Students' submissions can be downloaded from the ***Download submissions*** tab or the submission inspection page. You are able to only download the set of evaluation submissions (according to the task parameters) or all the submissions.
 
-Submissions are downloadable as *gzip tarball (.tgz)* files. You may need some third-party software if your operating system does not support this format natively. The files contain, for each submissions, a test file with extension *test* containing all the submission metadata and the associated archive folder containing all the files that have been exported using the `archive` API.
+Submissions are downloadable as *gzip tarball (.tgz)* files. You may need some third-party software if your operating system does not support this format natively. The files contain, for each submission, a test file with extension *test* containing all the submission metadata and the associated archive folder containing all the files that have been exported using the `archive` API.
 
-## Replaying submissions (Under testing)
+## Replaying submissions
 
 Student submissions can be replayed either from the *Replay submissions* and statistics pages or the
 submission inspection page. Different replay scheme are available:
@@ -99,17 +97,24 @@ submission inspection page. Different replay scheme are available:
 
 **All the tables can be downloaded in CSV format to make some further treatment in your favorite spreadsheet editor.**
 
-
-
 ## Course Statistics
 
-Page intended to show some charts related to the course, for every statistic, you can download the data as *csv file*. Now I will explain every chart below:
+Page intended to show some plots related to the course, for every statistic, you can download the data as *csv file*. The found plots are:
 
-- Grade count: Groups the grades of every task and shows you the number of grades, if the number of grades is grater the circle will be bigger.
-- Grade distribution: Shows how the grades are distributed for every class.
-- Submissions verdict (ALL): chart showing the number of submissions per task, showing the amount of submissions with status *ACCEPTED* and *WRONG_ANSWER*. Clicking on *Toggle normalize* button, changes the chart to see the percentage of submissions instead of just the amount of submissions.
-- Submissions verdict (BEST): Shows the number of submissions per task, but this only shows the best submissions. As well as the previous chart, you can *Tootle normalize* to show the percentage of submissions rather than the number of submissions.
+- *Grade count*: Groups the grades of every task and shows you the number of grades, if the number of grades is grater the circle will be bigger.
+- *Grade distribution*: Shows how the grades are distributed for every class.
+- *Submissions verdict (ALL)*: chart showing the number of submissions per task, showing the amount of submissions with status *ACCEPTED* and *WRONG_ANSWER*. Clicking on *Toggle normalize* button, changes the chart to see the percentage of submissions instead of just the amount of submissions.
+- *Submissions verdict (BEST)*: Shows the number of submissions per task, but this only shows the best submissions. As well as the previous chart, you can *Toggle normalize* to show the percentage of submissions rather than the number of submissions.
 
- **When you click on the corresponding shape of a chart, a table is displayed below the chart showing the information related to selected submissions.**
+### Notes
 
-**You also can download a csv file summing up the information of the selected statistic.** 
+- When you click on the corresponding shape of a chart, a table is displayed below the chart showing the information related to selected submissions.
+- You also can download a csv file summing up the information of the selected statistic.
+
+## Problem bank
+
+Problem is a tool that allows course administrators to copy public tasks from other courses. Here you can also add some of your courses to the bank, and that way, other instructors can see your tasks and copy them. In the *Tasks* you will see all available tasks to copy.
+
+## Plagiarism
+
+Here you can create plagiarism checks for all the tasks and in the different languages on UNCode. Just select the task you want to check, the language used for that task and if you have provided a base code for the students (e.g. notebooks submissions), thus the comparison is takes into account the base code. Then click on start to run the plagiarism check and wait until it finishes. Take into account that for large course this might take a long time to finish.
