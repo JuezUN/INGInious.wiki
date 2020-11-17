@@ -6,7 +6,7 @@ UNCode is currently used at the **Universidad Nacional De Colombia, Campus Bogot
 
 UNCode provides a backend which manages interaction with Docker and grading code, and a frontend which allows students to submit their code in a simple and beautiful interface. The frontend also includes a simple administration interface that allows teachers to check the progression of their students and to modify exercises in a simple way. Additionally, the backend is independent of the frontend and was made to be used as a library.
 
-Also, UNCode can be employed as an external grader for programming assignments in Learning Managment Systems (LMS) such as Moodle or OpenEDX. To understand more about the whole project, check the [UNCode page](https://juezun.github.io/UNCode_page/).
+Also, UNCode can be employed as an external grader for programming assignments in Learning Managment Systems (LMS) such as Moodle or OpenEDX. To understand more about the whole project, check the [UNCode page](https://juezun.github.io/).
 
 ![Universidad Nacional de Colombia](assets/images/UNAL_image.jpg)
 
@@ -34,4 +34,4 @@ Docker allow teachers to build new containers easily, to add new dependencies to
 
 ## Start Contributing
 
-Check the [documentation](Start-contributing) we have to start contributing on UNCode. For a better understanding on UNCode, see [Understand UNCode](Understand-UNCode), as well as the [UNCode page](https://juezun.github.io/UNCode_page/), where more information about the project is available.
+Check the [documentation](Start-contributing) we have to start contributing on UNCode. For a better understanding on UNCode, see [Understand UNCode](Understand-UNCode), as well as the [UNCode page](https://juezun.github.io/), where more information about the project is available.
