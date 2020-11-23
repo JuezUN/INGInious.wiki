@@ -43,7 +43,9 @@ Remember to see the other plugins to understand more how they work and their str
 
 ## Hooks
 
-As mentioned, you can use some hooks that are already added or create new ones to hook on UNCode for new features. See the [hooks list](https://inginious.readthedocs.io/en/v0.5/dev_doc/plugins.html#list-of-hooks) to understand how and when to use them. Additionally, there some few additional hooks that are not listed there. Check inside the plugins to see if there is a hook that might work for you.
+A hook can be seen as dictionary in python that is updated when UNCode is started and the plugins modify these dictionaries with new settings or options that the frontend should render. That way, you can extend the functionality of UNCode from plugins, as well as adding new hooks to the system.
+
+As mentioned, you can use some hooks that are already added or create new ones to hook on UNCode for new features. See the [hooks list](https://inginious.readthedocs.io/en/v0.5/dev_doc/plugins.html#list-of-hooks) to understand how and when to use them. Additionally, there are some few additional hooks that are not listed there. Check inside the plugins to see if there is a hook that might work for you.
 
 ## Minify static files
 

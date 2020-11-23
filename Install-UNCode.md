@@ -117,7 +117,9 @@ UNCode is intended to run on Linux (kernel 3.10+), also, throughout this guide, 
      - plugin_module: inginious.frontend.plugins.analytics
    ```
 
-7. You are almost done, but before you can start using locally UNCode, you have to insert a user to get around the application. Thus, the superadmin user is added manually in DB. Run next commands the user `superadmi` with the password `superadmin` as well. Feel free to change this if you want to.
+7. We already provide some sample tasks setup to use the different grading environments. [Download](./assets/course_example/test_course.zip) the sample course and uncompress the file inside the tasks folder.
+
+8. You are almost done, but before you can start using locally UNCode, you have to insert a user to get around the application. Thus, the superadmin user is added manually in DB. Run next commands the user `superadmi` with the password `superadmin` as well. Feel free to change this if you want to.
 
    ```bash
    mongo UNCode # Start the mongo shell and use the UNCode DB
@@ -132,7 +134,7 @@ UNCode is intended to run on Linux (kernel 3.10+), also, throughout this guide, 
    }) # Insert a superadmin called 'superadmin' and 'superadmin' as username and password. The password is coded in sha-512.
    ```
 
-8. If you have read the introduction of the wiki, you may have noticed that UNCode grades the student's submission via Docker containers. Thus, you have to download the corresponding images to be able to grade the submissions. Run the next commands:
+9. If you have read the introduction of the wiki, you may have noticed that UNCode grades the student's submission via Docker containers. Thus, you have to download the corresponding images to be able to grade the submissions. Run the next commands:
 
    ```bash
    sudo docker pull unjudge/inginious-c-base
@@ -151,7 +153,7 @@ UNCode is intended to run on Linux (kernel 3.10+), also, throughout this guide, 
    sudo docker tag unjudge/inginious-c-notebook ingi/inginious-c-notebook
    ```
 
-9. Finally, you are able to start UNCode. Remember that the `virtualenv` you previously created must be active. Run the next command inside the cloned repository
+10. Finally, you are able to start UNCode. Remember that the `virtualenv` you previously created must be active. Run the next command inside the cloned repository
 
    ```bash
    ./inginious-webapp
@@ -159,7 +161,7 @@ UNCode is intended to run on Linux (kernel 3.10+), also, throughout this guide, 
 
    After that, if everything went right, you should be able to open UNCode in http://localhost:8080. Now you can login with the `superadmin` user you previously created.
 
-10. (**OPTIONAL**) In case you want to also setup the linter and python tutor containers, follow this instructions:
+11. (**OPTIONAL**) In case you want to also setup the linter and python tutor containers, follow this instructions:
 
     - Outside the repository, create a `docker-compose.yml` with the next content:
 

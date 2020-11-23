@@ -11,6 +11,12 @@ Four steps are necessary to translate a string or a message:
 3. Translate the extracted strings (manually).
 4. Compile the translated strings into a `.mo` file.
 
+First off install python babel:
+
+```bash
+sudo apt-get install python-babel
+```
+
 ## 1. Mark strings as translatable
 
 To help in this process, UNCode globally installs the function **`_()`** that can be used to mark strings as translatable, being available across all python and template files (html) in the `frontend` package (INGInious repository). **Please mark all the strings that are displayed in the frontend.**
