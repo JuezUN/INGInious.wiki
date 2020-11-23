@@ -57,7 +57,7 @@ This is intended to illustrate the steps you should/must follow to create a task
    - *Memory limit test cases*: Set the maximum memory student's code can take for a every test case. This determines when a MEMORY_LIMIT_EXCEEDED error occurs.
    - *Output limit test cases*: Set the maximum output the student's code can generate for every test case. This prevents the code to fill grader environment memory. This determines when a OUTPUT_LIMIT_EXCEEDED error occurs.
    - *Test cases section*: Here you can add all the test cases to test the task. Every test case corresponds to 
-     an input/output files pair, being the files that you have added previously in *Task files* section. Once you add a test case you can set the **weight**; this the test case weight to calculate final grade. Also, you can check the option *Show differences* to show student more information when that test case returns WRONG ANSWER.
+     an input/output files pair, being the files that you have added previously in *Task files* section. Once you add a test case you can set the **weight**; this the test case weight to calculate final grade. Also, you can check the option *Show differences* to show student more information when that test case is not succeeded, also you can write some custom feedback that will be shown to the students for each test case.
 
 8. **(Optional) Preview**: in case you want to show the students an initial template so they can use it as a start point to solve the problem, use this tab. For that you must upload a file with the language extension and add this preview.
 
@@ -126,9 +126,10 @@ Follow next steps to create this type of tasks:
 
         1. *Test name*: give a name to the Test, this name will be shown to students.
         2. *Weight*: weight test with respect the other Tests to calculate the partial grade.
-        3. *Setup Code*: this is the same reason of the previous setup code, the difference is that this Setup Code is executed for this specific Test. You can use all kind of Python 3.6 code. Useful to create functions or declare variables to be used in every case.
-        4. **Test Cases**: as explained before, here you will add the different necessary cases to evaluate and correctly grade the submission. Here add the *Case code* and a *Expected output* to show students when they are wrong. Then click the '+' button to add it.
-        5. After adding cases and settings, you can save the Test. This will be a appended in the Tests table where you can edit/delete them or select whether you want to *show debug information* to students. This will show the student the grader code in case their code failed.re
+        3. *Custom feedback*: optional value that shows to the students the feedback you want to show them to try helping them.
+        4. *Setup Code*: this is the same reason of the previous setup code, the difference is that this Setup Code is executed for this specific Test. You can use all kind of Python 3.6 code. Useful to create functions or declare variables to be used in every case.
+        5. **Test Cases**: as explained before, here you will add the different necessary cases to evaluate and correctly grade the submission. Here add the *Case code* and a *Expected output* to show students when they are wrong. Then click the '+' button to add it.
+        6. After adding cases and settings, you can save the Test. This will be a appended in the Tests table where you can edit/delete them or select whether you want to *show debug information* to students. This will show the student the grader code in case their code failed.re
 
         Here are some images of a already configured task:
 
