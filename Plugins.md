@@ -173,3 +173,14 @@ There some parameters to setup this plugin:
 - `used_grading_environments` to select which grading environments are used, this is due to some other grading environments that are not used on UNCode, thus, the ones not listed here, are not shown. Also, in case this option is not set, all grading environments are shown.
 - `used_subproblem_types` is similar to the previous option, although, this is only related to subproblems that you want to show and allow the task creation.
 - Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
+
+## Rubric Scoring
+
+This is a plugin that adds a manual scoring option for the courses' administrators. The administrator can select a task, then a student and then a submission and evaluate it based in an interactive rubric and comments. The result is stored on `rubric_score` inside of `custom`, and the comments are stored on `comment` inside of `custom` too.
+
+To enable the plugin, add to your configuration file:
+
+```yaml
+plugins:
+  - plugin_module: inginious.frontend.plugins.rubric_scoring
+```
