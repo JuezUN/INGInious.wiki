@@ -32,29 +32,15 @@ plugins:
 
 Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
 
-## Custom input
-
-This plugin adds a field in the task view, to allow students test their code with their own tests and check whether their code is right or not. This plugin is completely correlated to `multilang` plugins, thus, to add this plugin, `multilang` must be active also.
-
-To enable the plugin, add to your configuration file:
-
-```yaml
-plugins:
-  - plugin_module: inginious.frontend.plugins.custom_input
-    use_minified: false # true as default
-```
-
-Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
-
 ## Grader generator
 
-This adds a tab to the task configuration page, this tab helps the instructor to automatically create the configuration files to grade the submissions. This is supported for Multilang, Datascience, HDL and Notebook submissions, for each type of task, there is a specific user interface as it is different for each type. Go to [How to create a task](How-to-create-a-task), for a deeper understanding on how to use this grade generator.
+This adds a tab to the task configuration page, this tab helps the instructor to automatically create the configuration files to grade the submissions. This is supported for Multilang, Datascience, HDL and Notebook submissions, for each type of task, there is a specific user interface as it is different for each type. Go to [How to create a task](How-to-create-a-task), for a deeper understanding on how to use this grade generator. 
 
 To enable the plugin, add to your configuration file:
 
 ```yaml
 plugins:
-  - plugin_module: inginious.frontend.plugins.custom_input
+  - plugin_module: inginious.frontend.plugins.grader_generator
     use_minified: False # true as default
 ```
 
@@ -62,7 +48,7 @@ Set the option `use_minified` to `false` in case you do not want to use the mini
 
 ## Multilang
 
-The goal of this plugin is to add new type of subproblems to UNCode, to allow the correct task configuration and allow students to upload code. This adds the type of subproblems to allow students to upload their code there, or upload file projects, such as .zip files with multiple scripts, and notebook submissions.
+The goal of this plugin is to add new type of subproblems to UNCode, to allow the correct task configuration and allow students to upload code. This adds the type of subproblems to allow students to upload their code there, or upload file projects, such as .zip files with multiple scripts, and notebook submissions. This plugin also use Custom input, that adds a field in the task view to allow students test their code with their own tests and check whether their code is right or not.
 
 Additionally, the Linter and Python tutor are integrated here, thus, the linter shows some hints to students about how to improve their code, and the Python tutor modal is added to embed this service. See the documentation about [Python tutor](Python-tutor) and [Linter](Linter) to view how they work and how these services are consumed by UNCode.
 
@@ -187,3 +173,14 @@ There some parameters to setup this plugin:
 - `used_grading_environments` to select which grading environments are used, this is due to some other grading environments that are not used on UNCode, thus, the ones not listed here, are not shown. Also, in case this option is not set, all grading environments are shown.
 - `used_subproblem_types` is similar to the previous option, although, this is only related to subproblems that you want to show and allow the task creation.
 - Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
+
+## Manual Scoring
+
+This is a plugin that adds a manual scoring option for the courses' administrators. The administrator can select a task, then a student and then a submission and evaluate it based in an interactive rubric and comments. The result is stored on `rubric_score` inside of `custom`, and the comments are stored on `comment` inside of `custom` too.
+
+To enable the plugin, add to your configuration file:
+
+```yaml
+plugins:
+  - plugin_module: inginious.frontend.plugins.manual_scoring
+```

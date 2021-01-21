@@ -35,10 +35,9 @@ The plugins being minified are:
 - Register students.
 - Multilang.
 - Grader generator.
-- Custom input.
-- Code preview
-- Analytics
-- Plagiarism
+- Code preview.
+- Analytics.
+- Plagiarism.
 
 Some of this plugins, generate more than one minified file, for example, multilang.
 
