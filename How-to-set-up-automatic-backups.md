@@ -8,7 +8,7 @@ For this process, we use [GDrive](https://github.com/prasmussen/gdrive) to store
 1. In the [Deployment](https://github.com/JuezUN/Deployment) repository you will find a file called *install_gdrive_db_backup.sh*, this file does the necessary steps to install this script:
 
    ```bash
-   wget https://raw.githubusercontent.com/JuezUN/Deployment/master/install_gdrive_db_backup.sh
+   wget https://raw.githubusercontent.com/JuezUN/Deployment/master/deployment_scripts/install_gdrive_db_backup.sh
    chmod +x install_gdrive_db_backup.sh
    ./install_gdrive_db_backup.sh
    ```
@@ -22,7 +22,6 @@ For this process, we use [GDrive](https://github.com/prasmussen/gdrive) to store
    This command, will give a link that you have to follow and give permissions to GDrive. Once this is done, it returns a token which you have to paste in the console.
 
    After this. you are ready to set up the cron jobs.
-
 
 3. **Cron job to automatize backup**
 
@@ -39,16 +38,19 @@ For this process, we use [GDrive](https://github.com/prasmussen/gdrive) to store
       Add the next cron in the opened file:
 
       ```bash
-      0 4 * * 1 cd /your/backup/local/repo/ && /usr/bin/uncode_database_backup create && /usr/bin/uncode_database_backup upload
+      0 4 * * 1 cd /your/backup/local/repo/ && /usr/bin/uncode_database_backup -a create
       ```
 
-### Automatic backup for task and course files
+## Automatic backup for task and course files
 
 In order to set up the automatic backup and set some crons, we should set up the ssh keys and put them in the remote repository.
 
 1. Configure the ssh on the remote. Follow the instructions on this page: https://docs.gitlab.com/ee/ssh/ (If your remote repository is not on GitLab, these instructions work for almost all of them, as the process to generate the ssh key is the same).
+
 2. The previous process must be done also for the **root user**. That means you must run the command to generate the ssh key as sudo: `sudo ssh-keygen ...` and also copy this key on GitLab.
+
 3. Go to your local repository an check the remote url is a ssh url. Run command `git config --list` to see the url is correct. To change the url run the next command: `git remote set-url origin <ssh_url>`.
+
 4. Check ssh connection for both users running `ssh -T git@gitlab.com` and `sudo ssh -T git@gitlab.com` for the case you are using GitLab.
 
 After these steps you are all set. Now you can push/pull to/from the repository the backups and is not necessary to set the username and password every time you run those commands.
@@ -57,7 +59,7 @@ Now in order to do automatic backups, you must set cron jobs for each backup (ta
 
 First check the [documentation](https://github.com/JuezUN/Deployment/tree/master/uncode_scripts) of uncode scripts to make the backups.
 
-**Cron for tasks backup**
+### Cron for tasks backup
 
 We consider that tasks are not changing very often, therefore a constant backup is not necessary. We consider a weekly backup is fair enough (every Sunday at 00:00:00). However, you are free to create your own backup policy.
 
@@ -66,8 +68,7 @@ We consider that tasks are not changing very often, therefore a constant backup 
 2. As it was described before, this example creates an automatic backup every Sunday at 00:00:00. Add the next cron.
 
    ```bash
-   0 0 * * 0 /usr/bin/uncode_tasks_backup create && /usr/bin/uncode_tasks_backup push
+   0 4 * * 1 /usr/bin/uncode_tasks_backup create && /usr/bin/uncode_tasks_backup push
    ```
 
 3. Save the file and the cron will be installed.
-
