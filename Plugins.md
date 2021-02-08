@@ -183,4 +183,28 @@ To enable the plugin, add to your configuration file:
 ```yaml
 plugins:
   - plugin_module: inginious.frontend.plugins.manual_scoring
+    use_minified: false # true as default
 ```
+Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
+
+## Contact Page
+
+This is a plugin that adds a contact page where the users can leave their comments, report a problem or request the creation of a new course. The message arrives to one or two Slack channel, depending on the configuration.
+
+The plugin works with Slack API, for that, it is necessary create a new Slack application, select the workspace target and enable Slack webhook, then you can get the URL of the channels. For more information you can see the next [tutorial](https://api.slack.com/tutorials/slack-apps-hello-world). 
+
+To enable the plugin, add to your configuration file:
+
+```yaml
+plugins:
+  - plugin_module: inginious.frontend.plugins.contact_page
+    use_minified: false # true as default
+    main_slack_url_message: https://hooks.slack.com/services/ #Example URL
+    slack_url_for_new_course: https://hooks.slack.com/services/ #Example URL
+```
+
+There some parameters to setup this plugin:
+
+- The parameter `slack_url_contact_channel` is mandatory. It is a URL of a Slack channel where the messages are received. If the secondary URL is enabled, this Channel only received comments and problem reports, else all messages arrive here.
+- Set the option `slack_url_course_creation_channel` like a secondary URL where messages with subject "create new course" arrive. Use it if you want separate the messages by the two kinds of subject.
+- Set the option `use_minified` to false in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is true.
