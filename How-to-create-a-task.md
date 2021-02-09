@@ -63,7 +63,13 @@ This is intended to illustrate the steps you should/must follow to create a task
 
      For example, if you allowed python, the template file must be name as *.py* and so on with all languages.
 
-9. Save the task and test!
+9. **(Optional) Set a tutorial and a solution for the task**: In the task editorial tab you can write a tutorial in RST language to help the students to understand the development of a possible solution to the task.
+
+     You can also add that solution by selecting a language from the previously chosen languages for the task subproblem, and the solution code in that language.
+
+     Both the tutorial and solution will be shown when the task submission deadline ends.
+
+10. Save the task and test!
 
 ## Notebook task
 
@@ -137,7 +143,11 @@ Follow next steps to create this type of tasks:
 
      ![1598401633528](assets/notebook_task2.png)
 
-5. Once you are done with the settings, save the task and test everything is correct and your solution code runs and gives the expected result.
+5. **(Optional) Set a tutorial and a solution for the task**: Like multilang tasks, you can add a tutorial and a solution to the task in the editorial tab.
+
+   However, to set the solution in a notebook task, you just need to choose a notebook file (.ipynb extension) from the task files you previosuly add.
+
+6. Once you are done with the settings, save the task and test everything is correct and your solution code runs and gives the expected result.
 
    **Common problems**: when testing, you may see that submission overflowed, this may be due to a too small memory limit in the setting so the sandbox container cannot start the grading. 
 
