@@ -48,4 +48,5 @@ plugins:
   - plugin_module: inginious.frontend.plugins.plagiarism
   - plugin_module: inginious.frontend.plugins.code_preview
   - plugin_module: inginious.frontend.plugins.analytics
+  - plugin_module: inginious.frontend.plugins.task_editorial
 ```
