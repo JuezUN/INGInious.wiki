@@ -38,6 +38,7 @@ The plugins being minified are:
 - Code preview.
 - Analytics.
 - Plagiarism.
+- Task editorial
 
 Some of this plugins, generate more than one minified file, for example, multilang.
 
