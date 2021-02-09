@@ -114,6 +114,7 @@ UNCode is intended to run on Linux (kernel 3.10+), also, throughout this guide, 
      - plugin_module: inginious.frontend.plugins.plagiarism
      - plugin_module: inginious.frontend.plugins.code_preview
      - plugin_module: inginious.frontend.plugins.analytics
+     - plugin_module: inginious.frontend.plugins.task_editorial
    ```
 
 7. We already provide some sample tasks setup to use the different grading environments. [Download](./assets/course_example/test_course.zip) the sample course and uncompress the file inside the tasks folder.
