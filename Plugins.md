@@ -198,9 +198,8 @@ To enable the plugin, add to your configuration file:
 ```yaml
 plugins:
   - plugin_module: inginious.frontend.plugins.contact_page
-    use_minified: false # true as default
-    main_slack_url_message: https://hooks.slack.com/services/ #Example URL
-    slack_url_for_new_course: https://hooks.slack.com/services/ #Example URL
+    slack_url_contact_channel: https://hooks.slack.com/services/ #Example URL
+    slack_url_course_creation_channel: https://hooks.slack.com/services/ #Example URL
 ```
 
 There some parameters to setup this plugin:
