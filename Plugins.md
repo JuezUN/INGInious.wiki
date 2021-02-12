@@ -140,6 +140,20 @@ plugins:
   - plugin_module: inginious.frontend.plugins.task_cache
 ```
 
+## Task editorial
+
+This plugin adds a new tab to task administration, which allows to set a tutorial and a possible solution to the task. This plugin also adds a new task menu section at the right side called `Editorial`, where the students will be able to see the tutorial content, and the solution language and code when the task deadline ends. 
+
+To enable the plugin, add to your configuration file:
+
+```yaml
+plugins:
+  - plugin_module: inginious.frontend.plugins.task_editorial
+    use_minified: False # true as default
+```
+
+Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
+
 ## UN template
 
 As UNCode is maintained and used at the National University of Colombia, it is mandatory to use some templates, such as the header and footer that all web applications at the university use. This plugin is in charge of only adding this template. You can remove deactivate this in case you do not want this is shown on your deployment.
