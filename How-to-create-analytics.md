@@ -14,7 +14,7 @@ The analytics plugin's code is located into the folder:
 
 *`inginious/frontend/webapp/plugins/analytics`*
 
-This tool is implemented as an UNCOde plugin, this in order to have the module decoupled from the base code. 
+This tool is implemented as an UNCode plugin, this in order to have the module decoupled from the base code. 
 The plugin adds a new in the superadmin menu on the right top, this is called _analytics_.
 
 This opens a page that contains the several current plots and some filters. The different plots are organized by tabs.
@@ -43,7 +43,7 @@ As per previous concept, UNCode currently tracks the following services:
 
 Here are described the two collections that this plugin uses:
 
-- **`analytics` **  this collection stores all data from tracked services. Here is an example of document:
+- **`analytics`:**  this collection stores all data from tracked services. Here is an example of document:
 
   ```json
   {
