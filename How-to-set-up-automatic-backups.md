@@ -105,7 +105,9 @@ We consider that tasks are not changing very often, therefore a constant backup 
 2. As it was described before, this example creates an automatic backup every Sunday at 00:00:00. Add the next cron.
 
    ```bash
-   0 0 * * 0 /usr/bin/uncode_config_files_backup /path/to/repository <server_name> <server_type (main/grader/tools)>
+   0 4 * * 0 /usr/bin/uncode_config_files_backup /path/to/repository <server_name> <server_type (main/grader/tools)> <push_commits (true/false)>
    ```
 
 3. Save the file and the cron will be installed.
+
+**Note**: in case there are several servers that modify the repository, be careful of leaving a time frame between crons in the different servers, that way the backups are done correctly.
