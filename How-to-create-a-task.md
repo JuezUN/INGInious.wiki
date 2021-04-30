@@ -12,6 +12,7 @@ This is intended to illustrate the steps you should/must follow to create a task
   - *Submission storage*: here you are able to decide the amount of submissions to store. That means, if you put 
     5 then the last 5 submissions will be stored for each student.
   - *Submission limits*: limits the number of submissions each student can do.
+  - *Allow later submission*: if this option is checked, the students will be able to do submissions after the deadline without affecting the grade. This is helpful for students that want to keep trying the problem to learn how to solve it.
   - *Accessible*: here set the time frame the task will be accessible by students.
   - **'random inputs' option is not used for our case, then do not modify the default values**. 
 
