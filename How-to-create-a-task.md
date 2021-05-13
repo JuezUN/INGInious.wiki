@@ -70,7 +70,11 @@ This is intended to illustrate the steps you should/must follow to create a task
 
      Both the tutorial and solution will be shown when the task submission deadline ends.
 
-10. Save the task and test!
+10. **(Optional) Task hints**: You can create hints to help students to solve the problem and apply a penalty to the student's grade when he unlock the hints. You must set a title and content for the hints that you want to show to students. 
+
+     Also, you can add a penalty for the hints if you want, which will be applied as a percentage of the final grade of the student, thus set a penalty from 0.0% to 100.0%.
+
+11. Save the task and test!
 
 ## Notebook task
 
@@ -148,7 +152,9 @@ Follow next steps to create this type of tasks:
 
    However, to set the solution in a notebook task, you just need to choose a notebook file (.ipynb extension) from the task files you previosuly add.
 
-6. Once you are done with the settings, save the task and test everything is correct and your solution code runs and gives the expected result.
+6. **(Optional) Task hints**: Like multilang tasks, you can add task hints to show them to the students. See 'Task hints' in Multilang tasks for more information.
+
+7. Once you are done with the settings, save the task and test everything is correct and your solution code runs and gives the expected result.
 
    **Common problems**: when testing, you may see that submission overflowed, this may be due to a too small memory limit in the setting so the sandbox container cannot start the grading. 
 
