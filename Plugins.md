@@ -154,6 +154,20 @@ plugins:
 
 Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
 
+## Task hints
+
+The task hints plugin adds an additional tab for task settings. This tab allows instructors to create hints for the task, which students can unlock to help them to reach the solution. Also instructors can set them a penalty which will be applied to the final grade on the submission if students decided to see the content of a hint.
+
+To enable the plugin, add to your configuration file:
+
+```yaml
+plugins:
+  - plugin_module: inginious.frontend.plugins.task_hints
+    use_minified: False # true as default
+```
+
+Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
+
 ## UN template
 
 As UNCode is maintained and used at the National University of Colombia, it is mandatory to use some templates, such as the header and footer that all web applications at the university use. This plugin is in charge of only adding this template. You can remove deactivate this in case you do not want this is shown on your deployment.
