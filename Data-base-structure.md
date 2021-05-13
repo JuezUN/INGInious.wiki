@@ -15,3 +15,4 @@ Next list are the collections present in the DB:
 * `tasks_cache`: here is stored some cache from tasks such as name, course, context, author, tags, and others. This is to avoid continuous access to the file system and help, for instance, to the problem bank for searching tasks. 
 * `analytics`: the analytics plugin uses this collection to store the visits to the several services or tools of UNCode. This collection is related to the `services` collection.
 * `services`: the analytics documents stored are associated to the data stored here.  The allows to add new services to be tracked by the analytics plugins.
+* `user_hints`: this collection is used by the Task Hints plugin to store all the hints that a user has unlocked in the tasks, their own penalties, and the total penalty which is used to calculate the student's total score.
