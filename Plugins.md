@@ -235,3 +235,73 @@ There some parameters to setup this plugin:
 - The parameter `slack_url_contact_channel` is mandatory. It is a URL of a Slack channel where the messages are received. If the secondary URL is enabled, this Channel only received comments and problem reports, else all messages arrive here.
 - Set the option `slack_url_course_creation_channel` like a secondary URL where messages with subject "create new course" arrive. Use it if you want separate the messages by the two kinds of subject.
 - Set the option `use_minified` to false in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is true.
+
+## User management
+
+This is a superadmin plugin. It adds a new page where the superadmin can search a student account and modify its basic data such as username, name and email.
+
+To enable the plugin, add to your configuration file:
+
+```yaml
+plugins:
+  - plugin_module: inginious.frontend.plugins.user_management
+    use_minified: false # true as default
+```
+
+### Add new collection information
+
+The plugin works with a json file  that summarizes the structure of the collection to find the username. By default, if there is not information about a collection, it will try with a field named `username`. 
+
+This is the normal structure of a item in the file: 
+
+```json
+"example": [
+    {
+      "path": "field0.field1.field2.field3",
+      "index_array": [1,3]
+    },
+    {
+      "path": "field5.field6.field7",
+      "index_array": []
+    }
+  ]
+```
+
+The file is formed by arrays of objects that contain the information about the collection. Each object in the array represents a field that contains the `username`. In this case, the array name `example` is the name of the collection. The structure of the collection indicates that there are three fields where `username` appears, therefore, there are three objects.
+
+Objects have two values: `path` and `index_array`. `path` indicates the route to get the `username` field in a mongo document. It does not need to be called `username`. `index_array` is an array where the fields of the path that are arrays in the collection are indicated.
+
+For example, first object indicates the `username` is stored in a field named `field3`, and `field1` and `field3` are arrays. The second object says that the `username` is in `field7` and neither field is an array.
+
+A mongo document as the example would be like this:
+
+```json
+{
+  "other_field": "val",
+  "field0": {
+    "field1": [
+      {
+        "field2": {
+          "field3": ["user1", "user2"],
+          "other_field": "val",
+        },
+        "other_field": "val",
+      },
+      {
+        "field2": {
+          "field3": ["user3", "user1"],
+          "other_field": "val",
+        },
+        "other_field": "val",
+      }
+    ]
+  },
+  "field5": {
+    "field6": {
+      "field7": "user1",
+      "other_field": "val",
+    },
+    "other_field": "val",
+  }
+}
+```
