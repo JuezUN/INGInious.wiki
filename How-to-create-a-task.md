@@ -54,6 +54,7 @@ This is intended to illustrate the steps you should/must follow to create a task
    - *Generate grader automatically*: **make sure it is checked** as this will generate all configurations files to grade the code and give student the desired feedback.
    - *Maximum diff lines*:  is the maximum of difference lines the grader is going to compute.
    - *Show runtime errors*: In case it is not checked, the student's result is either ACCEPTED or WRONG_ANSWER. If checked, it shows additional errors like RUNTIME_ERROR or TIME_LIMIT_EXCEEDED.
+   - *Ignore Presentation error*: In case it is checked, the presentation errors will be ignored when grading the student's submission. A PRESENTATION_ERROR is returned when the data in the output is correct, but it is not formatted in the proper way as in the expected output.
    - *Time limit test cases*: Set the maximum time a test case can take to run the student's code. This determines when a TIME_LIMIT_EXCEEDED error occurs.
    - *Memory limit test cases*: Set the maximum memory student's code can take for a every test case. This determines when a MEMORY_LIMIT_EXCEEDED error occurs.
    - *Output limit test cases*: Set the maximum output the student's code can generate for every test case. This prevents the code to fill grader environment memory. This determines when a OUTPUT_LIMIT_EXCEEDED error occurs.

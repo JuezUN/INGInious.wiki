@@ -118,3 +118,10 @@ Problem is a tool that allows course administrators to copy public tasks from ot
 ## Plagiarism
 
 Here you can create plagiarism checks for all the tasks and in the different languages on UNCode. Just select the task you want to check, the language used for that task and if you have provided a base code for the students (e.g. notebooks submissions), thus the comparison is takes into account the base code. Then click on start to run the plagiarism check and wait until it finishes. Take into account that for large course this might take a long time to finish.
+
+## Manual Scoring
+
+This tool allows instructors to add a manual grade and feedback for each of the student's submissions. The way this manual grade is given is using a rubric. UNCode initially provides a default rubric, though you can upload a custom rubric before you start grading the students, that way the rubric is more accurate for the course purposes. 
+To start using this tool, select a task, then select a student and then select a submission from the list to add feedback and a manual grade, then save the feedback. Additionally, the professor will be able to download a CSV with the manual grades for the course.
+
+In the other side, the student will be able to see the given feedback for each submission and task.

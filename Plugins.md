@@ -235,3 +235,16 @@ There some parameters to setup this plugin:
 - The parameter `slack_url_contact_channel` is mandatory. It is a URL of a Slack channel where the messages are received. If the secondary URL is enabled, this Channel only received comments and problem reports, else all messages arrive here.
 - Set the option `slack_url_course_creation_channel` like a secondary URL where messages with subject "create new course" arrive. Use it if you want separate the messages by the two kinds of subject.
 - Set the option `use_minified` to false in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is true.
+
+## Course creation
+
+This is a plugin that adds a utility to create courses following a pattern for the name, and standardizing the way the are named and identified. Additionally, it is possible to copy all the tasks from a course, that way they are kinda cloned.  
+
+To enable the plugin, add to your configuration file:
+
+```yaml
+plugins:
+  - plugin_module: inginious.frontend.plugins.course_creation
+    use_minified: false # true as default
+```
+Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.

@@ -50,4 +50,7 @@ plugins:
   - plugin_module: inginious.frontend.plugins.analytics
   - plugin_module: inginious.frontend.plugins.task_editorial
   - plugin_module: inginious.frontend.plugins.task_hints
+  - plugin_module: inginious.frontend.plugins.manual_scoring
+  - plugin_module: inginious.frontend.plugins.contact_page
+  - plugin_module: inginious.frontend.plugins.course_creation
 ```
