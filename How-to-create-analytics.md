@@ -150,4 +150,4 @@ This process involve two main steps:
   1. Create a new tab into the *analytics* template.
   2. Create a class and its prototype as `AnalyticsDiagram` (Defined in *analytics.js* file)  creating a new script for that new plot. In overall, have to override `_plotData` method (in charge to "draw" the information). Check the current script to have a guide on this.
   3. Ensure you are calling `plot()` method in the new plot when the new tab is opened.
-  4. Update the [Minify static files repo](https://github.com/JuezUN/Minify-static-files) with the new added file in the analytics part that generates the min files. This to update correctly the .min files with this new script. Then run `node index.js`.
+  4. Update the [Minify plugins utility](https://github.com/JuezUN/INGInious/tree/master/utils/minify_plugins) with the new added files in the analytics part that generates the min files. This is to update correctly the .min files with this new script. See the [Minify static files documentation](Minify-static-files) to see how to update this.

@@ -116,9 +116,13 @@ UNCode is intended to run on Linux (kernel 3.10+), also, throughout this guide, 
      - plugin_module: inginious.frontend.plugins.analytics
      - plugin_module: inginious.frontend.plugins.task_editorial
      - plugin_module: inginious.frontend.plugins.task_hints
+     - plugin_module: inginious.frontend.plugins.manual_scoring
+     - plugin_module: inginious.frontend.plugins.contact_page
+     - plugin_module: inginious.frontend.plugins.course_creation
+     - plugin_module: inginious.frontend.plugins.user_management
    ```
 
-7. We already provide some sample tasks setup to use the different grading environments. [Download](./assets/course_example/test_course.zip) the sample course and uncompress the file inside the tasks folder.
+7. We already provide some sample tasks to show how the different grading environments are used. [Download](./assets/course_example/test_course.zip) the sample course and uncompress the file inside the tasks folder.
 
 8. You are almost done, but before you can start using locally UNCode, you have to insert a user to get around the application. Thus, the superadmin user is added manually in DB. Run next commands the user `superadmi` with the password `superadmin` as well. Feel free to change this if you want to.
 
@@ -162,7 +166,7 @@ UNCode is intended to run on Linux (kernel 3.10+), also, throughout this guide, 
 
    After that, if everything went right, you should be able to open UNCode in http://localhost:8080. Now you can login with the `superadmin` user you previously created.
 
-11. (**OPTIONAL**) In case you want to also setup the linter and python tutor containers, follow this instructions:
+11. (**OPTIONAL**) In case you want to also setup the linter and python tutor containers, follow these instructions:
 
     - Outside the repository, create a `docker-compose.yml` with the next content:
 

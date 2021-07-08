@@ -46,4 +46,4 @@ Now that the course is configured to allow LTI connections from a LMS. You must 
 
 ## Additional documentation
 
-Check the INGInious original [documentation](https://inginious.readthedocs.io/en/v0.5/teacher_doc/lti.html) for more information.
+Check the INGInious original [documentation](https://inginious.readthedocs.io/en/v0.5/teacher_doc/lti.html) for more information, here there is also available documentation for Edx.

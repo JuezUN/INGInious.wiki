@@ -16,3 +16,4 @@ Next list are the collections present in the DB:
 * `analytics`: the analytics plugin uses this collection to store the visits to the several services or tools of UNCode. This collection is related to the `services` collection.
 * `services`: the analytics documents stored are associated to the data stored here.  The allows to add new services to be tracked by the analytics plugins.
 * `user_hints`: this collection is used by the Task Hints plugin to store all the hints that a user has unlocked in the tasks, their own penalties, and the total penalty which is used to calculate the student's total score.
+* `custom_tests`: this collection is used for custom tests in notebook tasks. This keeps track of the custom tests running for a given user.

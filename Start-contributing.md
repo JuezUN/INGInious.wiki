@@ -33,9 +33,9 @@ Test your modifications and always try to add testing for new functionalities, t
 python setup.py test
 ```
 
-## Minify plugins
+## Minify static files
 
-Minify static files in the plugins, so the production server takes into account the changes. See the [minify documentation](Minify-plugins) to learn how to do this. **Remember that doing this is mandatory**.
+Minify static files, so the production server takes into account the changes. See the [minify statis files documentation](Minify-static-files) to learn how to do this. **Remember that doing this is mandatory**.
 
 ## Internationalization (i18n)
 

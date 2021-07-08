@@ -21,7 +21,7 @@
      * [How to create statistics](How-to-create-statistics)
      * [How to create new analytics](How-to-create-analytics)
      * [Internationalization (i18n) - Translate messages](Update-translations)
-     * [Minify plugins](Minify-plugins)
+     * [Minify static files](Minify-static-files)
 * **Deploy UNCode**
    * [Install and deploy UNCode](Install-UNCode)
      - [Common problems](Common-problems)

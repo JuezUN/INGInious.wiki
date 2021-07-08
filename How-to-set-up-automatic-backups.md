@@ -1,5 +1,7 @@
 # How to set up automatic backups
-In UNCode we have two separate places where backups are done, a GitLab repository containing the task and course files and the Database backups in Google Drive, here you will know how to set up the different automatic backups for your production server, with the help of **cron jobs**.
+
+On UNCode we have two separate places where backups are done, a GitLab repository containing the task and course files and the Database backups in Google Drive, here you will know how to set up the different automatic backups for your production server, with the help of **cron jobs**.
+This guide will walk you through the steps to follow to setup the automatic backups in you _production_ server.
 
 ## Database automatic backups
 

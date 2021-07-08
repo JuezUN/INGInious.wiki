@@ -31,7 +31,7 @@ To *edit* a classroom, click on the quick link “*Edit classroom*” located on
 
 The student list is entirely managed by drag-and-drop. You can create a new group on the same page, set its maximum size, and drag-and-drop ungrouped students or already grouped students in the newly created group.
 
-#### ### Course structure upload
+#### Course structure upload
 
 You can generate the course classroom or team structure with an external tool and then upload it on INGInious. This is done with a **YAML** file, which structure for classrooms or teams are similar and described below. The course structure can be upload on the classroom or team list view in the course administration.
 

@@ -30,7 +30,6 @@ As this container inherits from the `multilang` container, it uses the same code
 
 Container in charge of grading Jupyter Notebook submissions, for that, it receives a `.ipynb` file with the student's code and it is executed against test cases (see [How to create a task](How-to-create-a-task)). Then, this is a different grading environment which can be selected in the task settings on UNCode. Check the [source code](https://github.com/JuezUN/INGInious-containers/tree/master/grading/notebook).
 
-
 ### [unjudge/hdl-uncode](https://hub.docker.com/r/unjudge/hdl-uncode)
 
 Submissions with Verilog and VHDL code are graded inside this container. The code is [here](https://github.com/JuezUN/INGInious-containers/tree/master/grading/hdl).

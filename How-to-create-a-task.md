@@ -61,15 +61,15 @@ This is intended to illustrate the steps you should/must follow to create a task
    - *Test cases section*: Here you can add all the test cases to test the task. Every test case corresponds to 
      an input/output files pair, being the files that you have added previously in *Task files* section. Once you add a test case you can set the **weight**; this the test case weight to calculate final grade. Also, you can check the option *Show differences* to show student more information when that test case is not succeeded, also you can write some custom feedback that will be shown to the students for each test case.
 
-8. **(Optional) Preview**: in case you want to show the students an initial template so they can use it as a start point to solve the problem, use this tab. For that you must upload a file with the language extension and add this preview.
+8. **(Optional) Code template**: in case you want to show the students an initial template so they can use it as a start point to solve the problem, use this tab. For that, you must select a language to add a template and select the file corresponding to that template. To upload a code template file, go to the Task files tab and upload it there. Once the file is uploaded, the file should be shown in the Code preview tab.
 
-     For example, if you allowed python, the template file must be name as *.py* and so on with all languages.
+     When the task is save and the student selects the language to do the submission, the code template will be shown.
 
-9. **(Optional) Set a tutorial and a solution for the task**: In the task editorial tab you can write a tutorial in RST language to help the students to understand the development of a possible solution to the task.
+9. **(Optional) Task editorial**: In the task editorial tab you can write a tutorial in RST language to help the students to understand the development of a possible solution to the task.
 
      You can also add that solution by selecting a language from the previously chosen languages for the task subproblem, and the solution code in that language.
 
-     Both the tutorial and solution will be shown when the task submission deadline ends.
+     Both the tutorial and solution will be shown to the students when the task submission deadline ends.
 
 10. **(Optional) Task hints**: You can create hints to help students to solve the problem and apply a penalty to the student's grade when he unlock the hints. You must set a title and content for the hints that you want to show to students. 
 
@@ -149,15 +149,19 @@ Follow next steps to create this type of tasks:
 
      ![1598401633528](assets/notebook_task2.png)
 
-5. **(Optional) Set a tutorial and a solution for the task**: Like multilang tasks, you can add a tutorial and a solution to the task in the editorial tab.
+5. **(Optional) Task editorial**: In the task editorial tab you can write a tutorial in RST language to help the students to understand the development of a possible solution to the task.
 
-   However, to set the solution in a notebook task, you just need to choose a notebook file (.ipynb extension) from the task files you previosuly add.
+     You can also add that solution by selecting a language from the previously chosen languages for the task subproblem, and the solution code in that language. To set the solution in a notebook task, you just need to choose a notebook file (.ipynb extension) from the task files you previously uploaded.
 
-6. **(Optional) Task hints**: Like multilang tasks, you can add task hints to show them to the students. See 'Task hints' in Multilang tasks for more information.
+     Both the tutorial and solution will be shown to the students when the task submission deadline ends.
+
+6. **(Optional) Task hints**: You can create hints to help students to solve the problem and apply a penalty to the student's grade when he unlock the hints. You must set a title and content for the hints that you want to show to students. 
+
+     Also, you can add a penalty for the hints if you want, which will be applied as a percentage of the final grade of the student, thus set a penalty from 0.0% to 100.0%.
 
 7. Once you are done with the settings, save the task and test everything is correct and your solution code runs and gives the expected result.
 
-   **Common problems**: when testing, you may see that submission overflowed, this may be due to a too small memory limit in the setting so the sandbox container cannot start the grading. 
+**Common problems**: when testing, you may see that submission overflowed, this may be due to a too small memory limit in the setting so the sandbox container cannot start the grading. 
 
 ## HDL / Verilog Tasks
 
