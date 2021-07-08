@@ -1,5 +1,5 @@
-UNCode - Distributed and maintained by the National University of Colombia
+UNCode - Distributed and maintained by the Universidad Nacional de Colombia, Campus Bogotá.
 
-[UNCode web page](https://juezun.github.io/)
+Visit the [UNCode web page](https://juezun.github.io/).
 
-[UNCode](https://uncode.unal.edu.co/)
+Visit [UNCode](https://uncode.unal.edu.co/).
