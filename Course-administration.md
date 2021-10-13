@@ -75,7 +75,7 @@ Here you can create a new task, where you have to add the *task id*, this id can
 - See the number of students who viewed each at least one time, the number of tries, as well as the number of students who succeeded the task.
 - Edit every task, see [How to create a task](How-to-create-a-task)
 - View the results of each task, this shows the results for this task for each student, its grade, number of submissions and the actual submissions of each students on this task. Also, you can download a *csv file* with this information and task grades.
-- When you click on *Change task order* button, this is to change the order in the tasks are shown to the user. This is important to, for example, show the last created tasks at the top of the tasks list.
+- When you click on *Change task order* button, this is to change the order in the tasks are shown to the user. This is important to, for example, show the last created tasks at the bottom of the tasks list.
 
 ## View Submissions
 
