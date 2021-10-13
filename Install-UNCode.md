@@ -70,7 +70,7 @@ UNCode is intended to run on Linux (kernel 3.10+), also, throughout this guide, 
    mkdir backup
    ```
 
-6. Create a `configuration.yaml` file inside the previously cloned repository.  This file specifies which plugins will run when the UNCode starts, as well as some general settings. To understand more the different settings, see the [configuration reference](configuration_reference). Here is a template you can use with the used plugins, although, notice it might not be up to date, as there might new plugins or introduced settings. For that, check the configuration reference previously mentioned as it is up to date.
+6. Create a `configuration.yaml` file inside the previously cloned repository.  This file specifies which plugins will run when the UNCode starts, as well as some general settings. To understand more the different settings, see the [configuration reference](https://github.com/JuezUN/INGInious/wiki/Configuration-reference). Here is a template you can use with the used plugins, although, notice it might not be up to date, as there might new plugins or introduced settings. For that, check the configuration reference previously mentioned as it is up to date.
 
    ```yaml
    backend: local
