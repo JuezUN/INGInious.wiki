@@ -30,8 +30,8 @@ use_minified_js: true
 plugins:
   - plugin_module: inginious.frontend.plugins.statistics
   - plugin_module: inginious.frontend.plugins.multilang
-    linter_url: "http://localhost:4567"
-    python_tutor_url: "http://localhost:8003"
+    linter_url: "http://localhost:4567/"
+    python_tutor_url: "http://localhost:8003/"
     use_wavedrom: true
   - plugin_module: inginious.frontend.plugins.grader_generator
   - plugin_module: inginious.frontend.plugins.UN_template
