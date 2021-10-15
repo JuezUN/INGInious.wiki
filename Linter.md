@@ -4,7 +4,7 @@ We have integrated **linters** to the code editor on UNCode for several programm
 
 The mentioned linters are provided via a Docker service on [Docker hub](https://hub.docker.com/r/unjudge/linter-web-service), where the image is called `unjudge/linter-web-service`, the source code is located in the repository [linter-web-service](https://github.com/JuezUN/linter-web-service).
 
-When a student edits their code in the integrated code editor on UNCode, a request is sent to the service in order to obtain some information about the code. The student can also click on a button to trigger this request and start the linting process.
+When a student edits their code in the integrated code editor on UNCode, they can click on "Perform lint" button to send a request to the Linter service in order to obtain some information about their code. Instructors can also click the button when reviewing students submissions.
 
 ## Contributing
 
