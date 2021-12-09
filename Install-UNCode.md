@@ -118,6 +118,8 @@ UNCode is intended to run on Linux (kernel 3.10+), also, throughout this guide, 
      - plugin_module: inginious.frontend.plugins.task_hints
      - plugin_module: inginious.frontend.plugins.manual_scoring
      - plugin_module: inginious.frontend.plugins.contact_page
+       slack_url_contact_channel: <main_channel_webhook_url>
+       slack_url_course_creation_channel: <course_creation_channel_webhook_url>
      - plugin_module: inginious.frontend.plugins.course_creation
      - plugin_module: inginious.frontend.plugins.user_management
    ```
