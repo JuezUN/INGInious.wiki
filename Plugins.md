@@ -123,7 +123,7 @@ Show plots about the course and add a page to students to see plots about their 
 
 ```yaml
 plugins:
-  - plugin_module: inginious.frontend.plugins.register_students
+  - plugin_module: inginious.frontend.plugins.statistics
     use_minified: false # true as default
 ```
 
@@ -176,7 +176,7 @@ As UNCode is maintained and used at the National University of Colombia, it is m
 
 ```yaml
 plugins:
-  - plugin_module: inginious.frontend.plugins.register_students
+  - plugin_module: inginious.frontend.plugins.UN_template
     use_minified: false # true as default
 ```
 
@@ -190,7 +190,7 @@ This is a plugin which makes several changes over INGInious, these changes are o
 
 ```yaml
 plugins:
-  - plugin_module: inginious.frontend.plugins.register_students
+  - plugin_module: inginious.frontend.plugins.UNCode
     used_grading_environments: ["multiple_languages", "HDL", "Data Science", "Notebook"] # Add others you think you'll need
     used_subproblem_types: ["code_multiple_languages", "code_file_multiple_languages", "notebook_file"] # Add others you think you'll need
     use_minified: false # true as default
