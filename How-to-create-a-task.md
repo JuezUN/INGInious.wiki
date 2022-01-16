@@ -41,6 +41,8 @@ This is intended to illustrate the steps you should/must follow to create a task
 
     Then you can click on 'add' button. As next step select the languages you want for your tasks, so the students can submit the code using the selected languages.
 
+  ***Note***: If you change  the **Grading environment**, the subproblem will be removed from the task and the **Problem Type** will change, so you will need to create a new one. This also occurs for Notebook tasks.
+
 5. In case the subproblem type is *Code file multiple languages*, you should set the available extension files and the maxim file size. See [How to submit a multilang code file task](How-to-assess-a-project), as the files must have a specific extension and structure.
 
 6. The **Task files** is the place where you put the necessary input/output files, files that will be used to assess the submissions. Following that, you can create a new file or upload one. Every input file will be a test case and an output file is used to compare with the output of student's code to check equality.  We suggest to name these files as *number_test_case.in*  for the case of input files (e.g. **1.in**) and *number_test_case.out* (e.g. **1.out**) as they automatically will be paired, reducing time in the next step. 
