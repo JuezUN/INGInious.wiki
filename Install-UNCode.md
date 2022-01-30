@@ -122,6 +122,7 @@ UNCode is intended to run on Linux (kernel 3.10+), also, throughout this guide, 
        slack_url_course_creation_channel: <course_creation_channel_webhook_url>
      - plugin_module: inginious.frontend.plugins.course_creation
      - plugin_module: inginious.frontend.plugins.user_management
+     - plugin_module: inginious.frontend.plugins.lti_register
    ```
 
 7. We already provide some sample tasks to show how the different grading environments are used. [Download](./assets/course_example/test_course.zip) the sample course and uncompress the file inside the tasks folder.
