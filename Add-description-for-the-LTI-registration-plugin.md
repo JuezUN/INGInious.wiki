@@ -46,6 +46,20 @@ plugins:
 
 Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
 
+## LTI Registration
+
+This plugin allows students to create a new UNCode account when accessing a task from a LTI course into a Learning Management System. When a student enter a new task, they must bind their UNCode account to the LMS through a page that displays the data provided to bind their account. If student doesn't have a UNCode account, a new option is displayed in the "*Bind your account*" menu, to create a new account with the username and email that student has in their account in the LMS. 
+
+To enable the plugin, add to your configuration file:
+
+```yaml
+plugins:
+  - plugin_module: inginious.frontend.plugins.lti_register
+    use_minified: false # true as default
+```
+
+Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
+
 ## Multilang
 
 The goal of this plugin is to add new type of subproblems to UNCode, to allow the correct task configuration and allow students to upload code. This adds the type of subproblems to allow students to upload their code there, or upload file projects, such as .zip files with multiple scripts, and notebook submissions. This plugin also use Custom input, that adds a field in the task view to allow students test their code with their own tests and check whether their code is right or not.
