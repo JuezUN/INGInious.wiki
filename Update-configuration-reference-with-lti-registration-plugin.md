@@ -56,4 +56,5 @@ plugins:
     slack_url_course_creation_channel: <course_creation_channel_webhook_url>
   - plugin_module: inginious.frontend.plugins.course_creation
   - plugin_module: inginious.frontend.plugins.user_management
+  - plugin_module: inginious.frontend.plugins.lti_register
 ```
