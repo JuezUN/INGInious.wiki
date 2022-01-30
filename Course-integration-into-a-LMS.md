@@ -22,6 +22,7 @@ To integrate the course into a LMS follow next steps:
    This keys are necessary when setting up an activity on the LMS
 
 2. (Optional) Enable option to send grades back to the LMS. This is highly recommended, as grades will be centralized in one platform.
+3. (Optional) Enable the options to allow the LMS to share the student's username and email with the LTI provider (UNCode). This is recommended to allow students to create a new UNCode account with their LMS account username and email.
 
 ## Setting up an activity on Moodle
 
@@ -42,7 +43,7 @@ Now that the course is configured to allow LTI connections from a LMS. You must 
 
 - When students enter to the activity through the LMS for the first time, they must create an account on UNCode firstly and then, they can login. After that, a LTI Binding process is done and the student is automatically registered on the course.
 
-  The email, username or passwords are not necessary to be the same on UNCode and the LMS.
+- A student can create a new UNCode account with the same username and email from their LMS account, but they can also create a new account from the UNCode page with a different data. The email, username or passwords are not necessary to be the same on UNCode and the LMS.
 
 ## Additional documentation
 
