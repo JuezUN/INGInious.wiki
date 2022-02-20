@@ -9,7 +9,7 @@
 * **Developer's Documentation**
    * [Understand UNCode](Understand-UNCode)
      * [Configuration reference](Configuration-reference)
-     * [Plugins](Plugins)
+     * [Plugins](UNCode-Plugins)
      * [Data base structure](Data-base-structure)
      * [Grading containers](Grading-containers)
      * [Python tutor](Python-tutor)

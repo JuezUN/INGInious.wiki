@@ -2,7 +2,7 @@
 
 UNCode, and as per the design of INGInious, provides a simple plugin system that allow to register some hooks to extend existing features, create new frontend pages and features, add new authentication methods, subproblem types, among others.
 
-As mentioned in other pages, there are several plugins that either us or INGInious have developed to extend the functionality initially provided by INGInious. See the current [developed plugins](Plugins). Additionally, to avoid doing big changes on the INGInous base code, the development of UNCode is pretty much based on adding plugins; if a new utility or functionality want to be added, add a new plugin or modify one of the current developed plugins.
+As mentioned in other pages, there are several plugins that either us or INGInious have developed to extend the functionality initially provided by INGInious. See the current [developed plugins](UNCode-Plugins). Additionally, to avoid doing big changes on the INGInous base code, the development of UNCode is pretty much based on adding plugins; if a new utility or functionality want to be added, add a new plugin or modify one of the current developed plugins.
 
 Thus, in a plugin you can add or call `hooks`, which is actually a callback function that you indicated with the `add_hook` method from `HookManager`. Please note that all hooks may be called by another thread, so all actions done into a hook have to be thread-safe.
 

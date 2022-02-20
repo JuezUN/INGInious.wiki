@@ -22,7 +22,7 @@ Due to the UNCode's architecture, it is possible to horizontally scale the front
 
 ## Plugins
 
-As already mentioned, the plugins are a important part of the frontend because it easily allows to extend UNCode and add/modify different features. To see the current plugins that either the INGInious contributors or the UNCode team, and that are currently used, refer to the [plugins page](Plugins).
+As already mentioned, the plugins are a important part of the frontend because it easily allows to extend UNCode and add/modify different features. To see the current plugins that either the INGInious contributors or the UNCode team, and that are currently used, refer to the [plugins page](UNCode-Plugins).
 
 ## UNCode Containers
 

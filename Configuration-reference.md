@@ -4,7 +4,7 @@ Configuring UNCode is done via a file named `configuration.yaml`.  This file is
 
 To see all the updated and all settings you can add to the `configuration.yaml` file, see the [INGInious documentation](https://inginious.readthedocs.io/en/v0.5/install_doc/config_reference.html#configuration-reference), as it has not changed on UNCode.
 
-Also, here is a template you can use, with the updated and currently used settings for UNCode. Also, as you may notice, the plugins also accept some additional parameters, check the [plugins documentation](Plugins) to understand each plugin.
+Also, here is a template you can use, with the updated and currently used settings for UNCode. Also, as you may notice, the plugins also accept some additional parameters, check the [plugins documentation](UNCode-Plugins) to understand each plugin.
 
 ```yaml
 backend: local
