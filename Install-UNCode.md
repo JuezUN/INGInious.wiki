@@ -127,7 +127,7 @@ UNCode is intended to run on Linux (kernel 3.10+), also, throughout this guide, 
 
 7. We already provide some sample tasks to show how the different grading environments are used. [Download](./assets/course_example/test_course.zip) the sample course and uncompress the file inside the tasks folder.
 
-8. You are almost done, but before you can start using locally UNCode, you have to insert a user to get around the application. Thus, the superadmin user is added manually in DB. Run next commands the user `superadmi` with the password `superadmin` as well. Feel free to change this if you want to.
+8. You are almost done, but before you can start using locally UNCode, you have to insert a user to get around the application. Thus, the superadmin user is added manually in DB. Run next commands the user `superadmin` with the password `superadmin` as well. Feel free to change this if you want to.
 
    ```bash
    mongo UNCode # Start the mongo shell and use the UNCode DB
