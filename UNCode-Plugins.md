@@ -105,6 +105,8 @@ Problem bank allows course administrators to copy tasks that are public for that
 
 A collection in Data Base is added: `problem_banks`, where the courses that are public to copy tasks from are set here.
 
+In order to use the plugin is necessary compile it. Run the [Setup Script](https://github.com/JuezUN/Deployment/blob/master/deployment_scripts/setup_problem_bank.sh) to setup the plugin
+
 To enable the plugin, add to your configuration file:
 
 ```yaml
