@@ -20,7 +20,6 @@ UNCode is intended to run on Linux (kernel 3.10+), also, throughout this guide, 
 
    - [docker 1.13.0+](https://docs.docker.com/install/)
    - [docker-compose 1.13.0+](https://docs.docker.com/compose/install/)
-   - [mongodb v3.4 or greater](https://docs.mongodb.com/manual/installation/) but lower to **4**
    - [Python **3.5**](https://cheiyung.wordpress.com/2017/05/26/how-to-install-python-3-5-2-on-ubuntu-linuxmint/)  and **Pip 3.5** - Make sure the installed version is **3.5**
 
    Run the next command to install some additional dependencies that include git, gcc, tidy, python3-dev and libzmq.
@@ -30,11 +29,65 @@ UNCode is intended to run on Linux (kernel 3.10+), also, throughout this guide, 
    ```
    For other linux distributions, check the [INGInious documentation](https://inginious.readthedocs.io/en/v0.5/install_doc/installation.html).
 
+2. Install mongoDB v3.4 or grater but lower to **4** [Official site here](https://docs.mongodb.com/manual/installation/) 
+
+   Downloading a mongoDB version previous to 4 might be slightly more complicated. 
+   The next commands may serve as an example for installing **mongoDB 3.6.23** in **Ubuntu 16.04 LTS**.
+
+   ```bash
+   wget -qO - https://www.mongodb.org/static/pgp/server-3.6.asc | sudo apt-key add -
+   echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu xenial/mongodb-org/3.6 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.6.list
+   sudo apt-get update
+   sudo apt-get install -y mongodb-org=3.6.23 mongodb-org-server=3.6.23 mongodb-org-shell=3.6.23 mongodb-org-mongos=3.6.23 mongodb-org-tools=3.6.23
+   ```
+
+   As stated in the official documentation, apt-get might later try to update mongo and its dependencies to newer versions. To prevent this, the next commands can be run:
+
+   ```bash
+   echo "mongodb-org hold" | sudo dpkg --set-selections
+   echo "mongodb-org-server hold" | sudo dpkg --set-selections
+   echo "mongodb-org-shell hold" | sudo dpkg --set-selections
+   echo "mongodb-org-mongos hold" | sudo dpkg --set-selections
+   echo "mongodb-org-tools hold" | sudo dpkg --set-selections
+   ```
+   To check mongoDB is working, first start the service:
+
+   ```bash
+   sudo systemctl start mongod
+   ```
+
+   In case "Failed to start mongod.service: Unit mongod.service not found" run 
+   ```bash
+   sudo systemctl daemon-reload
+   ```
+   and then try restarting the service once again.
+   
+   After no error message is returned, check the status of the service:
+   ```bash
+   sudo systemctl status mongod
+   ```
+
+   Finally, start a mongo shell:
+   ```bash
+   mongo
+   ```
+
+
 2. Install **Node JS** as it is necessary for some plugins and features.
 
    ```bash
    curl --silent --location https://rpm.nodesource.com/setup_10.x | sudo bash -
    sudo apt-get install -y nodejs
+   ```
+
+   ```bash
+   sudo apt-get update -y
+   sudo apt-get install build-essential libssl-dev -y
+   curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
+   source ~/.profile
+   nvm --version
+   nvm install 10.0 --lts
+   node --version
    ```
 
 3. Install the Python modules for UNCode:
