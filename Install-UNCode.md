@@ -32,7 +32,7 @@ UNCode is intended to run on Linux (kernel 3.10+), also, throughout this guide, 
 2. Install mongoDB v3.4 or grater but lower to **4** [Official site here](https://docs.mongodb.com/manual/installation/) 
 
    Downloading a mongoDB version previous to 4 might be slightly more complicated. 
-   The next commands may serve as an example for installing **mongoDB 3.6.23** in **Ubuntu 16.04 LTS**.
+   The next commandsmay serve as an example for installing **mongoDB 3.6.23** in **Ubuntu 16.04 LTS**.
 
    ```bash
    wget -qO - https://www.mongodb.org/static/pgp/server-3.6.asc | sudo apt-key add -
@@ -72,13 +72,15 @@ UNCode is intended to run on Linux (kernel 3.10+), also, throughout this guide, 
    mongo
    ```
 
-
-2. Install **Node JS** as it is necessary for some plugins and features.
+.
+3. Install **Node JS** as it is necessary for some plugins and features.
 
    ```bash
    curl --silent --location https://rpm.nodesource.com/setup_10.x | sudo bash -
    sudo apt-get install -y nodejs
    ```
+   
+   NodeJS 10.0 can also be installed through NVM to make it easier>
 
    ```bash
    sudo apt-get update -y
@@ -90,7 +92,10 @@ UNCode is intended to run on Linux (kernel 3.10+), also, throughout this guide, 
    node --version
    ```
 
-3. Install the Python modules for UNCode:
+   
+   
+
+4. Install the Python modules for UNCode:
 
    As UNCode is developed in Python, we recommend to use a [Python Virtual Environment](https://virtualenv.pypa.io/en/latest/), which isolates the python environment and the different python dependencies, that way, they do not interact with the environment installed in your machine.
 
@@ -110,20 +115,20 @@ UNCode is intended to run on Linux (kernel 3.10+), also, throughout this guide, 
      pip3 install --upgrade git+https://github.com/JuezUN/INGInious.git
      ```
 
-4. The main repository of UNCode is: https://github.com/JuezUN/INGInious, it contains all the frontend and backend code. Thus, it most be cloned as it will be pretty much the place where most of changes are done. Clone the UNCode repository in a separate folder of the environment:
+5. The main repository of UNCode is: https://github.com/JuezUN/INGInious, it contains all the frontend and backend code. Thus, it most be cloned as it will be pretty much the place where most of changes are done. Clone the UNCode repository in a separate folder of the environment:
 
    ```bash
    git clone https://github.com/JuezUN/INGInious.git
    ```
 
-5. Create a *task* and *backup* folder, this is optional of where you set them, we recommend you do this in the same directory where you are working at. This folders are necessary for UNCode, where the tasks file system is stored.
+6. Create a *task* and *backup* folder, this is optional of where you set them, we recommend you do this in the same directory where you are working at. This folders are necessary for UNCode, where the tasks file system is stored.
 
    ```bash
    mkdir tasks
    mkdir backup
    ```
 
-6. Create a `configuration.yaml` file inside the previously cloned repository.  This file specifies which plugins will run when the UNCode starts, as well as some general settings. To understand more the different settings, see the [configuration reference](https://github.com/JuezUN/INGInious/wiki/Configuration-reference). Here is a template you can use with the used plugins, although, notice it might not be up to date, as there might new plugins or introduced settings. For that, check the configuration reference previously mentioned as it is up to date.
+7. Create a `configuration.yaml` file inside the previously cloned repository.  This file specifies which plugins will run when the UNCode starts, as well as some general settings. To understand more the different settings, see the [configuration reference](https://github.com/JuezUN/INGInious/wiki/Configuration-reference). Here is a template you can use with the used plugins, although, notice it might not be up to date, as there might new plugins or introduced settings. For that, check the configuration reference previously mentioned as it is up to date.
 
    ```yaml
    backend: local
@@ -178,9 +183,9 @@ UNCode is intended to run on Linux (kernel 3.10+), also, throughout this guide, 
      - plugin_module: inginious.frontend.plugins.lti_register
    ```
 
-7. We already provide some sample tasks to show how the different grading environments are used. [Download](./assets/course_example/test_course.zip) the sample course and uncompress the file inside the tasks folder.
+8. We already provide some sample tasks to show how the different grading environments are used. [Download](./assets/course_example/test_course.zip) the sample course and uncompress the file inside the tasks folder.
 
-8. You are almost done, but before you can start using locally UNCode, you have to insert a user to get around the application. Thus, the superadmin user is added manually in DB. Run next commands the user `superadmin` with the password `superadmin` as well. Feel free to change this if you want to.
+9. You are almost done, but before you can start using locally UNCode, you have to insert a user to get around the application. Thus, the superadmin user is added manually in DB. Run next commands the user `superadmin` with the password `superadmin` as well. Feel free to change this if you want to.
 
    ```bash
    mongo UNCode # Start the mongo shell and use the UNCode DB
@@ -195,7 +200,7 @@ UNCode is intended to run on Linux (kernel 3.10+), also, throughout this guide, 
    }) # Insert a superadmin called 'superadmin' and 'superadmin' as username and password. The password is coded in sha-512.
    ```
 
-9. If you have read the introduction of the wiki, you may have noticed that UNCode grades the student's submission via Docker containers. Thus, you have to download the corresponding images to be able to grade the submissions. Run the next commands:
+10. If you have read the introduction ofs the wiki, you may have noticed that UNCode grades the student's submission via Docker containers. Thus, you have to download the corresponding images to be able to grade the submissions. Run the next commands:
 
    ```bash
    sudo docker pull unjudge/inginious-c-base
@@ -214,7 +219,7 @@ UNCode is intended to run on Linux (kernel 3.10+), also, throughout this guide, 
    sudo docker tag unjudge/inginious-c-notebook ingi/inginious-c-notebook
    ```
 
-10. Finally, you are able to start UNCode. Remember that the `virtualenv` you previously created must be active. Run the next command inside the cloned repository
+11. Finally, you are able to start UNCode. Remember that the `virtualenv` you previously created must be active. Run the next command inside the cloned repository
 
    ```bash
    ./inginious-webapp
@@ -222,7 +227,7 @@ UNCode is intended to run on Linux (kernel 3.10+), also, throughout this guide, 
 
    After that, if everything went right, you should be able to open UNCode in http://localhost:8080. Now you can login with the `superadmin` user you previously created.
 
-11. (**OPTIONAL**) In case you want to also setup the linter and python tutor containers, follow these instructions:
+12. (**OPTIONAL**) In case you want to also setup the linter and python tutor containers, follow these instructions:
 
     - Outside the repository, create a `docker-compose.yml` with the next content:
 
