@@ -13,11 +13,11 @@ To integrate the course into a LMS follow next steps:
    These are composed by consumer keys and secrets separated by a colon in the LTI keys field. For instance, here’s an example of a set of keys and secrets:
 
    ```
-   consumer_key_1:a_very_secret_password
-   consumer_key_2:wow_such_secret
+   consumerKey1:aVerySecretPassword
+   consumerKey2:wowSuchSecret
    ```
 
-   This defines two LTI keys, `consumer_key_1` and `consumer_key_2`, with passwords `a_very_secret_password` and `wow_such_secret`.  Make sure the passwords are alphanumeric and they are enough long for more security.
+   This defines two LTI keys, `consumerKey1` and `consumerKey2`, with passwords `aVerySecretPassword` and `wowSuchSecret`.  Make sure the passwords are alphanumeric and they are enough long for more security.
 
    This keys are necessary when setting up an activity on the LMS
 
