@@ -131,6 +131,25 @@ plugins:
 
 Set the option `use_minified` to `false` in case you do not want to use the minified static files for this plugin. In case this option is not set, by default is `true`.
 
+## Google authentication
+
+This plugin enables users to sign in with their Google accounts, if an user does not have an account on the platform, it is created based on their email's username.
+In order to use the plugin, the following steps are required:
+Steps more detailed and more information here: [Using OAuth 2.0 for Web Server Applications](https://developers.google.com/identity/protocols/oauth2/web-server#python)
+1. A google cloud account is needed, related with a project, then, it is necessary to enable the API's in the project. 
+2. Create authorization credentials. Add the respective redirect URI used in the webapp.
+3. Add the client_id and the client_secret in the configuration file
+
+```yaml
+plugins:
+  - plugin_module: inginious.frontend.plugins.auth.google_auth
+    id: "google_auth"
+    client_id: "<your_google_secret_id>"
+    client_secret: "<your_google_secret_key>"
+    debug: True # False as default, this allow the plugin work in a development enviroment
+```
+
+
 ## Statistics
 
 Show plots about the course and add a page to students to see plots about their performance along several courses. The students' statistics allow the students to understand more their performance in several courses, with the different feedbacks and grades obtained for all the tasks they have tried. In the course, a option in the course administration menu is added, there, administrators can see some plots about the course, check the feedback and grades for each task and see the different submissions for task.
