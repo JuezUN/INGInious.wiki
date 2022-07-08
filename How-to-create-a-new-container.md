@@ -49,7 +49,7 @@ mkdir my-new-container
    This *Dockerfile* copies the files inside this folder through the `ADD` clause and installs it through the command in the `RUN` clause. For more information about supported clauses, please  consult the [official documentation](https://docs.docker.com/engine/reference/builder).
 
    Its important to take into account 2 details: 
-      - As the container created is inheriting from the base containers, the corresponding images built are for x86 architectures. In case your machine runs on a particular architecture different to x86, complete rebuilding of previous images is required using buildx, official documentation [here] (https://docs.docker.com/desktop/multi-arch/)
+      - As the container created is inheriting from the base containers, the corresponding images built are for x86 architectures. In case your machine runs on a particular architecture different to x86, complete rebuilding of previous images is required using buildx, official documentation [here](https://docs.docker.com/desktop/multi-arch/)
 
       - Current implementation of the base containers are running Python 3.6, important to take into account when installing or using commands compatible with said version. Upgrade to Python 3.8 is pending and wiki will be updated when done.
 
