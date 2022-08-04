@@ -65,5 +65,5 @@ mkdir my-new-container
 docker build -t unjudge/inginious-c-<my-new-container> .
 ```
 
-7. Restart tthe UNCode process to register the new container within the other grading environments and try submitting code.
+7. Restart the UNCode process to register the new container within the other grading environments and try submitting code.
 8. In some cases it is necessary to do some changes in the frontend to start using the container and new submissions, for instance, it might be necessary to [add a new subproblem](How-to-add-a-new-subproblem) or to modify the available languages, for that check the `multilang` plugin to determine which changes are required.
