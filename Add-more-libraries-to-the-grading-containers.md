@@ -4,7 +4,7 @@ Given the architecture of UNCode, the grading containers (Docker) that are in ch
 
 ## Adding the library, deleting the image, reconstructing the image
 
-As the title states, based on the architecture shown in the picture above, the idea is to edit the respective Dockerfile [JuezUN/INGInious-containers](https://github.com/JuezUN/INGInious-containers/grading] (https://github.com/JuezUN/INGInious-containers/tree/master/grading) of the container you are interested in, then deleting all the images from the bottom until the edited container and finally re-build these containers.
+As the title states, based on the architecture shown in the picture above, the idea is to edit the respective Dockerfile [JuezUN/INGInious-containers](https://github.com/JuezUN/INGInious-containers/tree/master/grading) of the container you are interested in, then deleting all the images from the bottom until the edited container and finally re-build these containers.
 
 For example, **Lets say we're interested in OpenCV for c++, Java and Python**, we'd first edit the [multilang Dockerfile](https://github.com/JuezUN/INGInious-containers/tree/master/grading/multilang) and add the following line: 
 
