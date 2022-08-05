@@ -4,9 +4,9 @@ Given the architecture of UNCode, the grading containers (Docker) that are in ch
 
 ## Adding the library, deleting the image, reconstructing the image
 
-As the title states, based on the architecture shown in the picture above, the idea is to edit the respective Dockerfile [JuezUN/INGInious-containers](https://github.com/JuezUN/INGInious-containers/grading) of the container you are interested in, then deleting all the images from the bottom until the edited container and finally re-build these containers.
+As the title states, based on the architecture shown in the picture above, the idea is to edit the respective Dockerfile [JuezUN/INGInious-containers](https://github.com/JuezUN/INGInious-containers/grading](https://github.com/JuezUN/INGInious-containers/tree/master/grading) of the container you are interested in, then deleting all the images from the bottom until the edited container and finally re-build these containers.
 
-For example, **Lets say we're interested in OpenCV for c++, Java and Python**, we'd first edit the [multilang Dockerfile](https://github.com/JuezUN/INGInious-containers/grading/multilang) and add the following line: 
+For example, **Lets say we're interested in OpenCV for c++, Java and Python**, we'd first edit the [multilang Dockerfile](https://github.com/JuezUN/INGInious-containers/tree/master/grading/multilang) and add the following line: 
 
 ``RUN yum install opencv opencv-devel opencv-python``
 
@@ -21,7 +21,7 @@ docker tag ingi/inginious-c-multilang unjudge/inginious-c-multilang
 docker build -t "ingi/inginious-c-datascience" grading/data_science
 ```
 
-Ofcourse, it is always and option to simply delete all images bottom-up and the rebuilding everything top-bottom. and there is a small script to do so. **In case you simply prefer the "jack of all trades" inneficient route:**
+Ofcourse, it is always and option to simply delete all images bottom-up and the rebuilding everything top-bottom. and there is a small script to do so. **In case you simply prefer the "jack of all trades" inefficient route:**
 
 ```
 cd <your local directory path>/INGInious-containers
