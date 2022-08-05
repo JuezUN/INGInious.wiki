@@ -10,7 +10,7 @@ For example, **Lets say we're interested in OpenCV for c++, Java and Python**, w
 
 ``RUN yum install opencv opencv-devel opencv-python``
 
-Now, whenever we rebuild this container, openCV will be added and submissions sent to this type of container can import said library. However, as containers in UNCode inherit in a hierarchical  manner, we need to delete the children image of multilang: data_science.**For this hypothetical case, you'd run:**
+Now, whenever we rebuild this container, openCV will be added and submissions sent to this type of container can import said library. However, as containers in UNCode inherit in a hierarchical  manner, we need to delete the children image of multilang: data_science. **For this hypothetical case, you'd run:**
 ```
 docker rmi -f ingi/inginious-c-datascience
 docker rmi -f ingi/inginious-c-multilang
