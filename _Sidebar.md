@@ -17,7 +17,7 @@
    * [**Start contributing**](Start-contributing)
      * [How to create plugins](How-to-create-plugins)
      * [How to add a new subproblem for a task](How-to-add-a-new-subproblem-for-a-task)
-     * [Add more libraries to the grading containers](Add more libraries to the grading containers)
+     * [Add more libraries to the grading containers](Add-more-libraries-to-the-grading-containers)
      * [How to create a new container](How-to-create-a-new-container)
      * [How to create statistics](How-to-create-statistics)
      * [How to create new analytics](How-to-create-analytics)
