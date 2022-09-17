@@ -14,7 +14,7 @@ Do not forget to select the *multiple_languages* container to be capable to judg
 A *.zip* file must be submitted to assess a project and depending on the selected language there is a convention to submit a project onto the platform, these conventions are described for each language bellow:
 
 ### Java
-Submissions for projects written in Java are supported for _1.7 and 1.8 JDK_ versions. To submit a Java project, the _zip_ file containing a _src_ folder and a _lib_ folder must be provided.
+Submissions for projects written in Java are supported for _1.8 JDK_ versions. To submit a Java project, the _zip_ file containing a _src_ folder and a _lib_ folder must be provided.
 
 * **src:** this is the folder where **all** the written code must be located, this includes a _Main.java_ file which starts the program execution.
 

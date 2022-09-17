@@ -20,9 +20,11 @@ cd grading/
 mkdir my-new-container
 ```
 
-3. Copy files and/or necessary dependencies not installable by yum
+3. Copy files and/or necessary dependencies not installable by package managers
 
-   In the case that are needed software or files that are not available by package manager *'yum'* as in the case of [verilog](https://github.com/JuezUN/INGInious-containers/tree/master/grading/verilog) container. In order to add dependencies, just copy that what is needed into the already created folder.
+   The package managers available are *'dnf'* or *'yum'* on rockylinux base image and only *'yum'* on CentOS base image
+
+   In the case that are needed software or files that are not available by package managers as in the case of [verilog](https://github.com/JuezUN/INGInious-containers/tree/master/grading/verilog) container. In order to add dependencies, just copy that what is needed into the already created folder.
 
 4. Create a `Dockerfile`
 
@@ -39,6 +41,9 @@ mkdir my-new-container
    ```
 
    **FROM** clause specifies the immediate ancestor from the new container will inherit, for this case, this will be `unjudge/uncode-c-base`, which already contains a lot of utilities that you will probably use. You can choose which container you inherit from, as each container also implements different functionalities.
+   
+   Warning: Repository images on ``unjudge`` are now based on rockylinux, if you want older versions based on CentOS use ``unjudge/(repo):centos-python36`` tag
+
 
    **LABEL** clause specifies the new container's name. This name will be the same that is shown in the platform in the task settings, in environment tab.
 
@@ -51,7 +56,7 @@ mkdir my-new-container
    Its important to take into account 2 details: 
       - As the container created is inheriting from the base containers, the corresponding images built are for x86 architectures. In case your machine runs on a particular architecture different to x86, complete rebuilding of previous images is required using buildx, official documentation [here](https://docs.docker.com/desktop/multi-arch/)
 
-      - Current implementation of the base containers are running Python 3.6, important to take into account when installing or using commands compatible with said version. Upgrade to Python 3.8 is pending and wiki will be updated when done.
+      - Current implementation of the base containers are running Python 3.9, important to take into account when installing or using commands compatible with said version.
 
 5. Add your grading files
 
