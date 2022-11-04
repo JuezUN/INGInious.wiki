@@ -105,14 +105,21 @@ UNCode is intended to run on Linux (kernel 3.10+), also, throughout this guide, 
      sudo apt-get install python-virtualenv
      ```
 
-   - Create a *virtualenv* with `virtualenv -p python3 <virtualenv_name>`.
+   - Create a *virtualenv* with 
+      `virtualenv -p python3 <virtualenv_name>`.
 
    - Activate the virtualenv with `source env_name/bin/activate`
+
+   - In order to use the compatible versions of the dependencies with python 3.5, ensure that the default libs of *virtualenv* support  wheel 0.37.1 and setuptools 50.3.2, the last versions of this packages compatible with python 3.5:
+      ```bash
+      pip3 install wheel==0.37.1 setuptools==50.3.2 --no-cache
+      ```
+
 
    - Install the UNCode dependencies, with the environment active.
 
      ```bash
-     pip3 install --upgrade git+https://github.com/JuezUN/INGInious.git
+     pip3 install --upgrade git+https://github.com/JuezUN/INGInious.git --no-cache
      ```
 
 5. The main repository of UNCode is: https://github.com/JuezUN/INGInious, it contains all the frontend and backend code. Thus, it most be cloned as it will be pretty much the place where most of changes are done. Clone the UNCode repository in a separate folder of the environment:
