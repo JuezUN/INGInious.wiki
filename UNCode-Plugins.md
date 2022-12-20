@@ -352,4 +352,20 @@ A mongo document as the example would be like this:
     "other_field": "val",
   }
 }
+
+## Notebooks grader
+
+This plugin adds necessary endpoint to do notebooks submissions stuff, that allows to other services like *Google Colab* to do grading process and report the result to UNcode
+
+To enable the plugin, add to your configuration file:
+
+```yaml
+plugins:
+  - plugin_module: inginious.frontend.plugins.notebooks_grader
+    public_key_n: public key n value 
+    public_key_e: public key e value 
+```
+
+For get public key values, please contact project administration team, because these values are used in the notebook grade submission process.
+
 ```
