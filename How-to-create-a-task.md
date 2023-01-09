@@ -165,9 +165,141 @@ Follow next steps to create this type of tasks:
 
 **Common problems**: when testing, you may see that submission overflowed, this may be due to a too small memory limit in the setting so the sandbox container cannot start the grading. 
 
-## HDL / Verilog Tasks
+## HDL Tasks (Verilog/VHDL)
+This kind of tasks are similar to Multiple languages (Multilang) task but with some differences. Follow next steps to create this type of tasks:
 
-Coming soon...
+1. **Container setup**: 
+
+    Settings related to the sandbox and grading environment:
+
+    - *Timeout limit*: this is the CPU timeout in seconds to run all tests and give student a feedback. Do not set this value as it will be automatically calculated in a later process.
+    - *Memory*: is the maximum memory allowed in the submission. As well as in Timeout limit, do not set this value as it will be automatically calculated.
+    - *Grading environment*: **select HDL**. This is the grading environment for Verilog and VHDL tasks.
+    - No more settings are necessary.
+
+2. **Create a subproblem**:
+    This subproblem lets you pick the hardware description languages (Verilog or VHDL) for the task among other settings. 
+
+3. Set the subproblem ID (this ID may be the same ID as the task ID or whatever you want).
+
+4. Select the *problem type*, you should choose between *Code multiple languages* and *Code file multiple languages*. These problem types are explained below:
+
+  - Select **Code multiple languages**. Then you can click on 'add' button and select the hdl for the task.
+    **Currently, hdl tasks only support one kind of language per task.**
+
+    ***Note***: If you change  the **Grading environment**, the subproblem will be removed from the task and the **Problem Type** will change, so you will need to create a new one.
+
+5. The **Task files** is the place where you put the necessary input/output files, files that will be used to assess the submissions. Following that, you can create a new file or upload one.
+   In the cases of HDL, we need two files. The testbench and the golden model, written in the same language of the task. The golden model file should be the solution of the task, and the testbench may contain the stimulus that will be applied to the golden model and to the student code. Besides the stimulus, to define what to compare, the testbench should include the code to write in the standard output, the inputs and outputs of each instant of time that should be the same in both codes. That output should have this format:
+
+   **T**, _instant_of_time_, **INPUTS**, _input_1_name_, _input_1_value_, ..., _input_n_name_, _input_n_value_, **OUTPUT**, _output_1_name_, _output_1_value, ..., _output_n_name_, _output_n_value_
+
+   This can be achieve using `$monitor` and `$display` in Verilog and `report` in VHDL.
+
+   For instance, following a example of testbench in Verilog and VHDL of a module call compXOR.
+   - Verilog:
+     ```verilog
+     module compXOR_TB;
+         reg a;
+         reg b;
+         wire y;
+    
+         compXOR uut(a,b,y);
+         initial
+         begin
+        
+             a=0;b=0;#2
+             a=0;b=1;#2
+             a=1;b=0;#2
+             a=1;b=1;#2
+             $display("T, %d, INPUTS, a, %b, b, %b, OUTPUTS, y, %b",
+                      $time, a, b, y);
+             $finish;
+        
+         end
+         initial begin
+             $monitor("T, %d, INPUTS, a, %b, b, %b, OUTPUTS, y, %b",
+                      $time, a, b, y);
+         end
+     endmodule
+     ```
+   - VHDL
+     ```vhdl
+     -- Testbench for XOR gate
+     library IEEE;
+     use IEEE.std_logic_1164.all;
+
+     entity testbench is
+     -- Empty
+     end testbench;
+
+     architecture behavior of testbench is
+       component compXOR is
+         port (
+           a: in std_logic;
+           b: in std_logic;
+           y: out std_logic);
+       end component;
+       signal a : std_logic;
+       signal b : std_logic;
+       signal y : std_logic_vector(0 downto 0);
+    
+       -- Change according with the inputs and outputs number
+       function display(constant T: integer := 0; constant inp : std_logic_vector(1 downto 0);
+                       constant otp : std_logic_vector(0 downto 0) ) return string is
+         begin
+           return "T, " & INTEGER'IMAGE(T) & 
+             ", INPUTS, a, " & std_logic'IMAGE(inp(1))(2) & 
+                   ", b, " & std_logic'IMAGE(inp(0))(2) & 
+             ", OUTPUTS, y, " & std_logic'IMAGE(otp(0))(2) ;
+         end function display;
+       begin
+         uut: compXOR port map (
+           a => a,
+           b => b,
+           y => y(0)        
+         );
+ 
+         stim_proc: process
+         begin
+           a <= '0'; b <= '0'; wait for 10 ns; report display(0, a & b, y);
+           a <= '0'; b <= '1'; wait for 10 ns; report display(2, a & b, y);
+           a <= '1'; b <= '0'; wait for 10 ns; report display(4, a & b, y);
+           a <= '1'; b <= '1'; wait for 10 ns; report display(6, a & b, y);
+           report display(8, a & b, y); 
+           wait;
+         end process;
+       end;
+     ```
+
+   Also, it would be a good idea to create/upload a preview file to include the module/component name by defualt.
+
+6. Create the **Grader**:
+
+   Here you must configure how the task is going to be assessed:
+
+   - *Generate grader automatically*: **make sure it is checked** as this will generate all configurations files to grade the code and give student the desired feedback.
+   - *Maximum diff lines*:  is the maximum of difference lines the grader is going to compute.
+   - *Show runtime errors*: In case it is not checked, the student's result is either ACCEPTED or WRONG_ANSWER. If checked, it shows additional errors like RUNTIME_ERROR or TIME_LIMIT_EXCEEDED.
+   - *Entity (only on VHDL)*: When the task is set for VHDL, the name of the testbench entity should be set here.
+   
+   Also, you need to select which file is the testbench and which one is the golden model.
+
+7. **(Optional) Code template**: in case you want to show the students an initial template so they can use it as a start point to solve the problem, use this tab. For that, you must select a language to add a template and select the file corresponding to that template. To upload a code template file, go to the Task files tab and upload it there. Once the file is uploaded, the file should be shown in the Code preview tab.
+
+     When the task is save and the student selects the language to do the submission, the code template will be shown.
+
+8. **(Optional) Task editorial**: In the task editorial tab you can write a tutorial in RST language to help the students to understand the development of a possible solution to the task.
+
+     You can also add that solution by selecting a language from the previously chosen languages for the task subproblem, and the solution code in that language.
+
+     Both the tutorial and solution will be shown to the students when the task submission deadline ends.
+
+9. **(Optional) Task hints**: You can create hints to help students to solve the problem and apply a penalty to the student's grade when he unlock the hints. You must set a title and content for the hints that you want to show to students. 
+
+     Also, you can add a penalty for the hints if you want, which will be applied as a percentage of the final grade of the student, thus set a penalty from 0.0% to 100.0%.
+
+10. Save the task and test!
 
 ## Additional Settings
 
