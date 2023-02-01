@@ -367,4 +367,9 @@ plugins:
     public_key_e: public key e value 
 ```
 
-For get public key values, please contact project administration team, because these values are used in the notebook grade submission process.
+_Note:_ For get public key values, please contact project administration team, because these values are used in the notebook grading submission process.
+
+When this plugin is correctly installed , you can access to the following endpoints (check [documentation](https://drive.google.com/file/d/1lnDewfRflxX205Ng1r66bF3AEgi_3qSl/view?usp=sharing)):
+1.  `api/notebook_grader`
+2.  `api/notebook_grader/submit`
+3.  `api/user_roles`
