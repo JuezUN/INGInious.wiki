@@ -38,6 +38,7 @@ As per previous concept, UNCode currently tracks the following services:
 - **Data science - Code submission**
 - **Notebook submission**
 - **HDL - Code submission**
+- **Notebbok (External Grading) Submissions**
 - **Task editorial - Tutorial**
 - **Task editorial - Solution**
 - **Task hints - Unlocked by students**
