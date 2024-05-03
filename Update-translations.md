@@ -1,7 +1,7 @@
 # Translating messages
 
 On UNCode, there are two places where messages need to be translated, this is the main repository, where the frontend is located, and the containers repository, there the submissions are assessed and the feedback is generated. 
-In this guide you will sew how to translate and update the messages in both repositories.
+In this guide you will see how to translate and update the messages in both repositories.
 
 ## Introduction
 
